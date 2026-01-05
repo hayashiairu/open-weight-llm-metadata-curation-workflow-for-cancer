@@ -1,0 +1,11 @@
+.env
+.venv
+tmp
+__pycache__
+docs/private
+docs/Command_memo.md
+docs/WORKLOG.md
+logs
+input
+output
+out

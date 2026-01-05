@@ -1,0 +1,7 @@
+requests
+PyYAML
+pandas
+matplotlib
+openai
+google-genai
+python-dotenv

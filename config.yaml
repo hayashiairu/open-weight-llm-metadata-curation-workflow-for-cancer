@@ -1,0 +1,111 @@
+# Basic configuration for the self-contained workflow
+inputs:
+  ids_file: ../ids.txt         # Fallback PRJ list (one per line); usually no changes needed (only referenced when Step1 series is not run or fails)
+  ena_fields: all              # ENA read_run fields to fetch. Usually leave as all; specify columns only if you want to narrow (comma-separated)
+
+network:
+  ncbi_email: ${NCBI_EMAIL:-}
+  ncbi_api_key: ${NCBI_API_KEY:-}
+  polite_delay_with_key: 0.10
+  polite_delay_without_key: 0.34
+
+llm:
+  provider: local  # local | openai | gemini
+  base_url: ${LLM_BASE_URL:-http://127.0.0.1:1234} # Usually no changes needed (default for local)
+  model: ${LLM_MODEL:-local-model} # Usually no changes needed
+  temperature: 0.0 # For reproducibility, keeping it fixed at 0.0 is recommended
+  max_tokens: 60000 # Max value differs by model
+  vote_runs: 1  # number of voting iterations; use an odd count
+  vote_mode: interleave  # sequential runs the same ID consecutively; interleave runs different IDs consecutively and repeats that multiple times
+  concurrency: auto  # Parallel worker count for Step6/Step8 (auto=auto-detect)
+  # concurrency_max: 4  # Upper limit when auto (enable if needed)
+  parallel_models: auto  # Model IDs used for parallel processing (auto=auto-detect / comma-separated/array)
+  reasoning:
+    effort: # Specify one or all of low, medium, high
+      - low
+      # - medium
+      # - high
+
+    allowed_for:
+      # List model names that support reasoning levels (e.g., gpt-oss-20b, gpt-oss-120b)
+      - openai/gpt-oss-20b
+      - openai/gpt-oss-120b
+
+
+  # Define common items as anchors to reduce duplication
+  defaults:
+    openai_common: &openai_common
+      provider: openai
+      base_url: https://api.openai.com/v1
+      temperature: 0.0
+      max_output_tokens: 5000
+      # api_key_env: OPENAI_API_KEY
+      # organization: ${OPENAI_ORG_ID:-}
+      # project: ${OPENAI_PROJECT_ID:-}
+    gemini_common: &gemini_common
+      provider: gemini
+      temperature: 0.0
+      max_output_tokens: 5000
+      # api_key_env: GEMINI_API_KEY  
+
+  models:
+    - name: ${LLM_MODEL:-local-model}
+      provider: local
+      base_url: ${LLM_BASE_URL:-http://127.0.0.1:1234}
+      temperature: 0.0
+      max_tokens: 60000
+
+    - name: gpt-4o-mini-2024-07-18
+      <<: *openai_common
+
+    - name: gpt-3.5-turbo-0125
+      <<: *openai_common
+
+    - name: gpt-4o-2024-11-20
+      <<: *openai_common
+
+    - name: gpt-5.1-2025-11-13
+      <<: *openai_common
+
+    - name: gpt-5.2-2025-12-11
+      <<: *openai_common
+
+    - name: gemini-3-pro-preview
+      <<: *gemini_common
+
+    - name: gemini-2.5-flash
+      <<: *gemini_common
+
+    - name: gemini-2.5-pro
+      <<: *gemini_common
+
+
+paths:
+  out_dir: ./out
+  strict_compact: ./out/strict/compact.tsv
+  retrieve_dir: ./out/retrieve
+  yaml_dir: ./out/yaml
+  yaml_integrate_dir: ./out/yaml_integrate
+  json_dir: ./out/json
+  tsv_dir: ./out/tsv
+  logs_dir: ./out/logs
+
+run:
+  resume_llm: true
+  batch_size: 1
+
+
+search:
+  # Category settings to generate search expressions from specified keywords
+  keywords:
+    Organism: Arabidopsis thaliana
+    Category1: ABA, abscisic acid
+    # You can specify multiple categories as below
+    # Organism: Arabidopsis thaliana, Oryza sativa
+    # Category1: ABA, abscisic acid
+    # Category2: drought, dehydration, desiccation
+    # Category3: sodium chloride, salt, salinity, nacl
+
+    # The organism/species can also be changed
+    # Organism: Solanum lycopersicum
+    # Category1: heat, high temperature
