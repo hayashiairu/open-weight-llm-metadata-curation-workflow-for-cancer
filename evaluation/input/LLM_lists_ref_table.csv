@@ -1,0 +1,16 @@
+Model Name,Open-Weight Model or Closed Model
+gemini-2_5-pro,Closed
+gpt-3_5-turbo-0125,Closed
+gpt-4o-2024-11-20,Closed
+gpt-4o-mini-2024-07-18,Closed
+gpt-5_1-2025-11-13,Closed
+gemma-3-27b-it-qat,Open-weight
+gpt-oss-safeguard-20b,Open-weight
+gpt-oss-safeguard-120b,Open-weight
+meta_llama-3_3-70b,Open-weight
+openai_gpt-oss-20b,Open-weight
+openai_gpt-oss-120b,Open-weight
+qwen3-30b-a3b-instruct-2507,Open-weight
+qwen3-30b-a3b-thinking-2507,Open-weight
+qwen3-next-80b-a3b-instruct,Open-weight
+qwen3-next-80b-a3b-thinking,Open-weight

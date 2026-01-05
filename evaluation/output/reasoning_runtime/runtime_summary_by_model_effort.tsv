@@ -1,0 +1,18 @@
+model	model_slug	total_seconds	mean_seconds	median_seconds	min_seconds	max_seconds	step_count	effort	model_effort
+meta/llama-3.3-70b	meta_llama-3_3-70b	13082.997	87.21997999999999	78.721	44.497	228.278	150		meta/llama-3.3-70b
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking	5747.8060000000005	38.31870666666667	33.186	16.224	148.865	150		qwen3-next-80b-a3b-thinking
+openai/gpt-oss-120b	openai_gpt-oss-120b	4168.619	27.79079333333333	24.3995	11.571	76.268	150	high	openai/gpt-oss-120b (high)
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507	3736.287	24.908579999999997	21.581	10.981	80.261	150		qwen3-30b-a3b-thinking-2507
+gemma-3-27b-it-qat	gemma-3-27b-it-qat	3113.282	20.755213333333334	17.5245	11.427	73.851	150		gemma-3-27b-it-qat
+openai/gpt-oss-20b	openai_gpt-oss-20b	2834.863	18.899086666666665	16.633000000000003	7.339	61.329	150	high	openai/gpt-oss-20b (high)
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b	1864.463	12.429753333333332	10.6985	8.252	35.738	150		gpt-oss-safeguard-120b
+gemini-2.5-pro	gemini-2_5-pro	1701.467	11.343113333333333	11.1795	7.879	17.196	150		gemini-2.5-pro
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b	1233.91	8.226066666666668	7.250500000000001	4.19	23.646	150		gpt-oss-safeguard-20b
+openai/gpt-oss-120b	openai_gpt-oss-120b	1101.381	7.3425400000000005	6.4775	4.913	22.312	150	low	openai/gpt-oss-120b (low)
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct	754.209	5.02806	4.339	2.819	17.348	150		qwen3-next-80b-a3b-instruct
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507	628.492	4.189946666666667	3.412	2.098	19.165	150		qwen3-30b-a3b-instruct-2507
+openai/gpt-oss-20b	openai_gpt-oss-20b	587.066	3.9137733333333333	3.3415	2.16	13.479	150	low	openai/gpt-oss-20b (low)
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18	413.123	2.7541533333333335	2.428	1.604	12.397	150		gpt-4o-mini-2024-07-18
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13	314.145	2.0943	1.7755	1.352	11.275	150		gpt-5.1-2025-11-13
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125	248.259	1.65506	1.5325	1.061	7.541	150		gpt-3.5-turbo-0125
+gpt-4o-2024-11-20	gpt-4o-2024-11-20	223.244	1.4882933333333332	1.2525	0.89	10.485	150		gpt-4o-2024-11-20

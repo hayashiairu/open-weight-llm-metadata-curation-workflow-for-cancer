@@ -1,0 +1,20 @@
+model,tn,fp,tp,fn
+GroundTruth,87,0,63,0
+gemini-2.5-pro,87,0,63,0
+gemma-3-27b-it-qat,47,40,61,2
+gpt-3.5-turbo-0125,24,63,58,5
+gpt-4o-2024-11-20,64,23,63,0
+gpt-4o-mini-2024-07-18,20,67,63,0
+gpt-5.1-2025-11-13,85,2,63,0
+gpt-oss-safeguard-120b,86,1,60,3
+gpt-oss-safeguard-20b,86,1,57,6
+meta/llama-3.3-70b,73,14,63,0
+openai/gpt-oss-120b_high,87,0,56,7
+openai/gpt-oss-120b_low,86,1,63,0
+openai/gpt-oss-20b_high,86,1,57,6
+openai/gpt-oss-20b_low,85,2,57,6
+qwen3-30b-a3b-instruct-2507,66,21,61,2
+qwen3-30b-a3b-thinking-2507,85,2,61,2
+qwen3-next-80b-a3b-instruct,79,8,56,7
+qwen3-next-80b-a3b-thinking,86,1,62,1
+Keyword Search Only (Baseline),0,87,63,0

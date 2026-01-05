@@ -6,6 +6,6 @@ docs/private
 docs/Command_memo.md
 docs/WORKLOG.md
 logs
-input
-output
+./input
+./output
 out

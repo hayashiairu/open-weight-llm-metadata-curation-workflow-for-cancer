@@ -1,0 +1,2851 @@
+model	model_slug	effort	project_id	elapsed_seconds	attempt_count
+gemini-2.5-pro	gemini-2_5-pro		PRJDB12411	12.382	1
+gemini-2.5-pro	gemini-2_5-pro		PRJDB16700	10.333	1
+gemini-2.5-pro	gemini-2_5-pro		PRJDB19151	10.958	1
+gemini-2.5-pro	gemini-2_5-pro		PRJDB8937	10.563	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1015548	11.838	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1018551	9.656	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1018554	10.168	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1044781	10.348	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1044786	11.728	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1050300	11.162	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1053369	11.846	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1053374	16.048	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1055983	16.142	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1074004	10.362	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1079275	9.603	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1106028	10.44	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1112323	8.126	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1124053	9.718	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1129160	12.959	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1136873	9.236	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1138281	8.278	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1138285	11.8	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1138801	13.406	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1142581	11.865	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1147759	11.252	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1154239	10.975	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1165902	9.513	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1165906	15.568	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1165907	13.749	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1168602	11.705	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1168996	11.922	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1172690	11.774	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1180071	12.104	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1189139	9.945	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1192979	12.251	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1226523	12.39	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1226582	9.255	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1236297	11.908	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA1271459	9.857	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA174345	12.703	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA176941	11.401	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA186682	9.17	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA209324	10.969	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA210964	12.875	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA211593	10.673	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA224133	10.57	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA254520	9.533	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA272719	12.238	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA274888	11.075	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA277840	13.678	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA287644	9.571	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA295091	12.197	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA301696	9.899	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA304022	12.729	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA305733	11.197	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA319314	14.528	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA319316	13.554	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA319318	9.648	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA354330	11.659	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA357502	10.666	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA371677	12.153	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA384645	11.776	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA389285	10.647	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA394661	10.822	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA397381	12.534	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA414048	13.004	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA415950	13.227	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA417368	11.807	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA429044	12.354	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA453845	9.405	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA471243	9.745	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA472051	10.699	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA472158	12.489	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA472615	15.177	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA476580	8.72	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA476945	11.696	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA478998	11.158	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA481192	9.454	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA494179	11.305	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA495475	13.027	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA511671	12.384	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA516444	10.626	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA517928	13.021	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA525303	8.122	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA525779	10.98	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA525889	12.656	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA529456	12.162	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA535520	9.776	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA554610	10.601	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA559405	11.375	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA561412	13.001	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA561790	8.832	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA566150	13.038	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA596797	10.999	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA596802	16.235	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA596803	10.085	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA605012	11.249	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA606319	9.909	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA606322	11.588	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA606323	10.814	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA624860	11.325	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA625854	11.039	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA629080	11.524	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA633096	11.988	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA638540	11.719	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA640131	11.615	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA640132	10.822	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA643438	11.007	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA648301	11.432	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA661303	9.908	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA674046	11.329	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA684572	9.878	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA716051	14.246	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA716237	10.775	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA716326	14.349	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA716333	10.668	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA716334	13.435	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA723054	16.55	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA724937	12.842	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA737113	17.196	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA750649	12.464	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA751234	11.788	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA757014	15.484	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA758370	11.786	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA761292	12.036	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA776258	8.051	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA783308	10.554	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA785166	10.272	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA790961	10.537	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA791315	11.333	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA794834	9.646	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA802049	9.584	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA802053	10.751	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA806785	12.083	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA813142	9.387	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA814870	9.927	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA833202	9.119	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA848121	12.844	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA857316	10.418	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA858805	10.459	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA885377	9.803	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA886097	8.188	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA912160	10.675	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA922503	9.175	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA931753	9.563	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA933625	10.31	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA949227	7.879	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA953419	10.181	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA974737	12.345	1
+gemini-2.5-pro	gemini-2_5-pro		PRJNA987608	8.86	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJDB12411	17.298	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJDB16700	14.817	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJDB19151	14.027	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJDB8937	23.099	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1015548	23.479	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1018551	35.721	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1018554	17.731	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1044781	18.125	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1044786	16.771	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1050300	15.037	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1053369	30.858	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1053374	24.287	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1055983	18.405	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1074004	20.392	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1079275	15.836	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1106028	16.506	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1112323	11.427	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1124053	17.15	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1129160	62.007	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1136873	24.722	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1138281	12.248	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1138285	13.312	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1138801	14.525	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1142581	15.836	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1147759	17.849	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1154239	15.309	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1165902	18.415	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1165906	15.16	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1165907	17.858	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1168602	16.395	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1168996	16.387	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1172690	16.31	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1180071	15.68	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1189139	15.394	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1192979	22.34	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1226523	30.052	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1226582	16.366	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1236297	18.042	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA1271459	18.327	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA174345	14.559	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA176941	17.863	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA186682	14.689	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA209324	15.374	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA210964	14.26	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA211593	15.764	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA224133	42.778	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA254520	16.08	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA272719	18.053	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA274888	14.214	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA277840	15.237	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA287644	17.524	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA295091	15.543	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA301696	17.681	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA304022	15.808	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA305733	16.088	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA319314	72.847	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA319316	16.739	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA319318	21.414	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA354330	14.093	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA357502	12.993	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA371677	16.612	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA384645	20.113	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA389285	16.883	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA394661	20.904	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA397381	14.339	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA414048	14.079	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA415950	23.56	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA417368	17.134	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA429044	14.87	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA453845	16.645	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA471243	18.489	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA472051	16.348	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA472158	16.223	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA472615	22.909	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA476580	17.006	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA476945	15.96	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA478998	34.251	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA481192	12.077	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA494179	39.272	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA495475	13.307	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA511671	24.98	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA516444	13.854	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA517928	73.851	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA525303	38.277	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA525779	15.906	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA525889	13.988	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA529456	16.62	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA535520	15.646	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA554610	23.585	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA559405	18.716	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA561412	61.421	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA561790	21.08	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA566150	42.077	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA596797	26.215	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA596802	19.681	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA596803	21.206	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA605012	15.914	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA606319	27.907	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA606322	21.679	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA606323	20.615	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA624860	19.416	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA625854	12.484	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA629080	13.662	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA633096	19.386	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA638540	17.525	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA640131	16.052	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA640132	22.459	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA643438	18.606	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA648301	15.088	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA661303	18.331	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA674046	15.529	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA684572	18.211	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA716051	27.281	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA716237	21.771	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA716326	22.613	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA716333	16.846	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA716334	19.247	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA723054	20.733	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA724937	22.037	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA737113	32.237	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA750649	29.015	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA751234	20.996	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA757014	49.711	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA758370	16.452	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA761292	16.613	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA776258	19.118	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA783308	16.841	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA785166	15.651	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA790961	17.777	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA791315	16.207	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA794834	18.33	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA802049	33.58	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA802053	24.026	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA806785	18.968	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA813142	15.772	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA814870	18.586	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA833202	15.672	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA848121	20.797	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA857316	15.001	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA858805	20.509	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA885377	16.211	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA886097	14.616	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA912160	60.42	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA922503	20.24	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA931753	15.955	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA933625	19.284	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA949227	12.1	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA953419	17.566	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA974737	14.498	1
+gemma-3-27b-it-qat	gemma-3-27b-it-qat		PRJNA987608	15.956	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJDB12411	4.789	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJDB16700	1.763	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJDB19151	1.969	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJDB8937	2.092	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1015548	1.697	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1018551	2.346	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1018554	1.367	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1044781	1.887	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1044786	1.665	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1050300	1.139	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1053369	1.826	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1053374	1.443	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1055983	1.505	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1074004	1.349	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1079275	1.334	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1106028	1.971	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1112323	2.171	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1124053	1.48	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1129160	1.94	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1136873	1.737	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1138281	1.541	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1138285	1.703	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1138801	1.249	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1142581	1.749	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1147759	1.537	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1154239	1.738	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1165902	1.439	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1165906	1.387	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1165907	1.58	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1168602	1.077	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1168996	1.181	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1172690	1.804	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1180071	1.246	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1189139	1.166	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1192979	1.833	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1226523	1.814	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1226582	1.332	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1236297	1.43	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA1271459	4.3	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA174345	1.534	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA176941	1.971	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA186682	1.78	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA209324	1.848	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA210964	1.265	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA211593	1.221	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA224133	1.474	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA254520	1.274	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA272719	1.247	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA274888	1.724	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA277840	1.759	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA287644	1.222	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA295091	1.742	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA301696	2.041	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA304022	1.352	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA305733	1.473	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA319314	2.086	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA319316	1.23	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA319318	1.738	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA354330	1.435	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA357502	1.43	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA371677	1.934	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA384645	2.257	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA389285	1.756	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA394661	1.95	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA397381	1.515	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA414048	1.14	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA415950	1.824	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA417368	1.636	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA429044	1.642	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA453845	1.432	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA471243	1.329	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA472051	1.582	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA472158	1.802	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA472615	1.424	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA476580	1.228	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA476945	1.276	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA478998	1.995	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA481192	1.73	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA494179	1.238	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA495475	1.531	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA511671	1.459	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA516444	1.301	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA517928	1.832	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA525303	1.369	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA525779	1.634	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA525889	1.19	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA529456	1.352	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA535520	1.656	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA554610	1.615	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA559405	4.95	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA561412	1.908	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA561790	1.191	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA566150	1.716	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA596797	1.507	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA596802	1.296	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA596803	1.649	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA605012	1.143	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA606319	1.276	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA606322	1.403	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA606323	1.399	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA624860	1.694	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA625854	1.257	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA629080	1.446	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA633096	1.433	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA638540	1.498	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA640131	1.615	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA640132	1.268	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA643438	1.375	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA648301	1.505	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA661303	1.128	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA674046	1.867	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA684572	1.138	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA716051	1.287	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA716237	2.047	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA716326	1.207	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA716333	1.368	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA716334	1.207	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA723054	1.739	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA724937	1.836	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA737113	1.819	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA750649	1.222	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA751234	1.817	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA757014	1.802	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA758370	1.486	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA761292	1.369	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA776258	1.643	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA783308	1.13	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA785166	1.943	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA790961	1.12	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA791315	7.541	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA794834	1.677	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA802049	1.583	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA802053	1.419	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA806785	1.574	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA813142	1.471	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA814870	1.064	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA833202	1.215	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA848121	1.842	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA857316	1.742	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA858805	1.19	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA885377	1.167	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA886097	1.558	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA912160	1.875	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA922503	1.199	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA931753	1.372	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA933625	2.239	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA949227	2.043	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA953419	1.871	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA974737	1.061	1
+gpt-3.5-turbo-0125	gpt-3_5-turbo-0125		PRJNA987608	1.801	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJDB12411	2.441	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJDB16700	1.504	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJDB19151	2.045	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJDB8937	1.532	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1015548	2.296	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1018551	1.127	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1018554	1.428	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1044781	1.005	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1044786	1.199	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1050300	1.12	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1053369	1.236	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1053374	1.512	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1055983	1.253	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1074004	1.804	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1079275	1.23	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1106028	0.965	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1112323	7.594	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1124053	0.996	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1129160	1.574	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1136873	1.006	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1138281	1.316	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1138285	1.174	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1138801	1.185	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1142581	1.721	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1147759	0.976	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1154239	1.151	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1165902	1.25	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1165906	1.024	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1165907	1.465	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1168602	1.432	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1168996	1.888	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1172690	1.354	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1180071	1.149	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1189139	1.145	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1192979	1.075	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1226523	1.719	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1226582	1.061	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1236297	1.122	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA1271459	1.226	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA174345	1.228	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA176941	1.232	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA186682	1.559	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA209324	1.188	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA210964	0.915	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA211593	1.29	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA224133	1.487	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA254520	1.365	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA272719	1.273	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA274888	1.157	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA277840	1.1	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA287644	1.052	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA295091	0.962	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA301696	1.12	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA304022	1.288	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA305733	1.636	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA319314	3.896	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA319316	1.513	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA319318	1.084	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA354330	1.16	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA357502	1.054	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA371677	1.168	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA384645	1.663	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA389285	1.044	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA394661	1.572	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA397381	1.133	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA414048	1.302	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA415950	4.104	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA417368	1.027	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA429044	1.31	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA453845	0.89	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA471243	1.312	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA472051	0.943	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA472158	4.154	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA472615	1.282	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA476580	2.061	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA476945	1.127	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA478998	1.764	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA481192	1.558	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA494179	1.594	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA495475	1.894	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA511671	1.357	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA516444	1.284	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA517928	2.639	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA525303	1.415	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA525779	1.136	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA525889	1.113	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA529456	1.261	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA535520	1.228	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA554610	1.347	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA559405	1.709	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA561412	1.711	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA561790	1.258	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA566150	1.479	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA596797	1.179	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA596802	2.078	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA596803	0.961	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA605012	1.253	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA606319	0.976	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA606322	1.297	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA606323	1.824	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA624860	0.925	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA625854	1.02	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA629080	1.128	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA633096	1.43	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA638540	1.32	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA640131	2.015	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA640132	1.11	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA643438	1.192	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA648301	1.192	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA661303	2.34	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA674046	0.954	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA684572	1.124	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA716051	1.839	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA716237	2.059	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA716326	1.264	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA716333	1.252	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA716334	1.632	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA723054	1.318	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA724937	1.058	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA737113	1.34	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA750649	1.013	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA751234	1.537	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA757014	2.112	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA758370	1.102	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA761292	1.198	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA776258	1.065	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA783308	10.485	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA785166	1.654	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA790961	1.265	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA791315	1.063	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA794834	0.952	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA802049	1.64	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA802053	1.216	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA806785	1.228	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA813142	1.118	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA814870	0.899	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA833202	1.086	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA848121	1.721	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA857316	0.973	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA858805	1.182	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA885377	1.068	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA886097	0.962	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA912160	1.439	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA922503	1.31	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA931753	1.077	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA933625	1.49	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA949227	1.549	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA953419	1.087	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA974737	0.938	1
+gpt-4o-2024-11-20	gpt-4o-2024-11-20		PRJNA987608	1.037	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJDB12411	3.726	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJDB16700	3.529	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJDB19151	2.448	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJDB8937	2.548	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1015548	3.429	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1018551	2.261	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1018554	5.143	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1044781	2.439	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1044786	2.939	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1050300	2.214	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1053369	4.482	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1053374	2.918	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1055983	2.872	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1074004	2.105	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1079275	2.62	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1106028	2.159	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1112323	2.11	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1124053	2.233	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1129160	2.967	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1136873	2.723	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1138281	2.5	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1138285	2.951	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1138801	2.153	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1142581	2.762	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1147759	2.631	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1154239	2.187	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1165902	2.658	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1165906	3.236	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1165907	2.486	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1168602	2.291	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1168996	2.13	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1172690	3.077	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1180071	2.453	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1189139	2.125	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1192979	2.014	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1226523	2.853	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1226582	2.157	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1236297	11.11	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA1271459	2.18	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA174345	12.397	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA176941	2.154	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA186682	2.774	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA209324	2.218	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA210964	2.144	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA211593	2.329	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA224133	2.688	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA254520	2.355	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA272719	2.364	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA274888	2.995	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA277840	2.916	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA287644	2.686	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA295091	3.054	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA301696	2.236	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA304022	2.547	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA305733	2.031	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA319314	2.846	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA319316	3.469	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA319318	2.987	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA354330	1.861	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA357502	2.439	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA371677	3.492	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA384645	2.918	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA389285	2.358	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA394661	4.339	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA397381	2.319	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA414048	2.863	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA415950	1.943	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA417368	2.352	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA429044	1.897	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA453845	4.629	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA471243	2.281	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA472051	2.866	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA472158	2.374	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA472615	2.006	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA476580	2.313	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA476945	2.319	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA478998	2.774	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA481192	2.041	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA494179	2.228	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA495475	2.197	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA511671	2.029	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA516444	2.515	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA517928	3.105	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA525303	2.407	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA525779	2.339	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA525889	2.318	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA529456	2.022	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA535520	2.116	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA554610	2.36	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA559405	3.327	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA561412	2.867	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA561790	2.155	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA566150	1.874	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA596797	2.174	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA596802	2.559	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA596803	2.915	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA605012	2.13	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA606319	2.187	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA606322	2.055	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA606323	2.225	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA624860	2.303	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA625854	2.02	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA629080	3.702	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA633096	2.521	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA638540	2.142	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA640131	2.326	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA640132	2.119	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA643438	2.263	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA648301	2.512	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA661303	1.604	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA674046	2.654	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA684572	2.037	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA716051	3.088	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA716237	2.335	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA716326	2.198	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA716333	2.24	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA716334	2.899	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA723054	2.118	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA724937	4.336	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA737113	2.583	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA750649	2.375	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA751234	2.462	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA757014	7.417	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA758370	1.897	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA761292	5.273	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA776258	2.2	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA783308	2.513	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA785166	2.065	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA790961	2.23	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA791315	2.109	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA794834	2.578	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA802049	2.884	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA802053	2.344	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA806785	2.417	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA813142	2.508	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA814870	3.141	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA833202	4.042	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA848121	2.415	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA857316	3.419	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA858805	2.138	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA885377	2.487	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA886097	4.198	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA912160	2.832	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA922503	2.403	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA931753	2.842	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA933625	2.329	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA949227	2.665	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA953419	2.656	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA974737	2.15	1
+gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18		PRJNA987608	2.637	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJDB12411	2.148	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJDB16700	1.695	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJDB19151	1.879	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJDB8937	6.485	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1015548	1.887	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1018551	2.087	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1018554	1.535	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1044781	1.715	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1044786	1.767	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1050300	1.681	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1053369	1.841	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1053374	1.662	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1055983	1.833	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1074004	1.858	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1079275	1.942	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1106028	1.915	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1112323	1.848	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1124053	5.585	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1129160	2.682	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1136873	1.701	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1138281	1.552	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1138285	1.784	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1138801	1.753	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1142581	4.189	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1147759	2.076	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1154239	1.685	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1165902	1.467	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1165906	1.632	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1165907	1.43	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1168602	1.812	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1168996	1.553	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1172690	1.465	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1180071	1.657	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1189139	1.372	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1192979	1.972	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1226523	1.738	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1226582	1.52	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1236297	1.695	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA1271459	1.427	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA174345	1.919	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA176941	1.439	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA186682	1.724	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA209324	1.556	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA210964	1.711	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA211593	1.781	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA224133	1.81	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA254520	1.683	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA272719	1.612	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA274888	2.046	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA277840	1.473	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA287644	1.577	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA295091	1.576	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA301696	1.598	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA304022	1.825	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA305733	2.614	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA319314	2.152	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA319316	1.65	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA319318	2.447	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA354330	1.602	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA357502	1.438	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA371677	2.347	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA384645	1.838	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA389285	1.634	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA394661	1.672	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA397381	1.572	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA414048	1.977	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA415950	1.522	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA417368	1.684	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA429044	1.618	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA453845	1.831	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA471243	1.636	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA472051	2.351	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA472158	1.884	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA472615	2.191	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA476580	2.099	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA476945	1.707	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA478998	2.222	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA481192	2.586	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA494179	1.727	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA495475	2.271	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA511671	1.839	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA516444	1.765	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA517928	3.178	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA525303	2.378	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA525779	1.657	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA525889	1.521	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA529456	1.352	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA535520	1.652	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA554610	1.648	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA559405	1.505	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA561412	1.97	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA561790	2.254	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA566150	1.78	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA596797	1.593	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA596802	1.647	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA596803	2.004	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA605012	1.796	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA606319	2.538	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA606322	2.532	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA606323	1.561	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA624860	1.528	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA625854	1.771	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA629080	1.493	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA633096	10.604	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA638540	1.681	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA640131	2.286	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA640132	2.029	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA643438	1.77	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA648301	2.226	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA661303	1.443	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA674046	1.394	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA684572	1.977	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA716051	3.265	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA716237	10.554	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA716326	1.815	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA716333	1.576	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA716334	2.016	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA723054	1.44	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA724937	1.853	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA737113	1.854	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA750649	2.823	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA751234	1.783	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA757014	1.767	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA758370	1.741	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA761292	1.495	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA776258	1.618	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA783308	1.517	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA785166	1.517	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA790961	2.534	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA791315	1.422	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA794834	2.453	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA802049	1.839	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA802053	1.678	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA806785	2.928	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA813142	1.783	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA814870	1.885	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA833202	2.127	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA848121	2.081	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA857316	2.275	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA858805	1.885	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA885377	1.715	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA886097	2.06	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA912160	1.895	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA922503	1.674	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA931753	1.574	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA933625	1.675	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA949227	1.786	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA953419	1.643	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA974737	1.825	1
+gpt-5.1-2025-11-13	gpt-5_1-2025-11-13		PRJNA987608	11.275	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJDB12411	13.552	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJDB16700	10.549	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJDB19151	11.328	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJDB8937	12.076	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1015548	12.614	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1018551	18.396	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1018554	10.271	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1044781	15.592	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1044786	8.914	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1050300	9.065	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1053369	14.594	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1053374	14.325	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1055983	13.599	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1074004	10.671	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1079275	9.554	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1106028	11.196	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1112323	9.665	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1124053	9.563	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1129160	25.17	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1136873	11.003	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1138281	27.039	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1138285	11.239	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1138801	12.107	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1142581	9.938	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1147759	12.896	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1154239	11.718	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1165902	23.262	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1165906	11.515	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1165907	12.103	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1168602	10.979	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1168996	10.78	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1172690	9.077	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1180071	10.514	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1189139	9.818	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1192979	10.531	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1226523	20.329	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1226582	11.786	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1236297	9.803	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA1271459	10.249	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA174345	9.715	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA176941	11.902	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA186682	8.855	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA209324	9.111	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA210964	9.33	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA211593	9.842	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA224133	18.616	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA254520	9.901	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA272719	8.869	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA274888	9.37	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA277840	11.778	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA287644	9.516	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA295091	12.643	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA301696	10.867	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA304022	9.574	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA305733	10.089	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA319314	35.738	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA319316	17.166	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA319318	11.533	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA354330	9.915	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA357502	10.553	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA371677	8.717	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA384645	12.08	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA389285	9.553	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA394661	10.873	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA397381	9.127	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA414048	9.172	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA415950	13.275	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA417368	10.582	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA429044	8.998	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA453845	10.467	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA471243	9.612	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA472051	9.666	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA472158	11.271	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA472615	23.66	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA476580	8.964	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA476945	10.704	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA478998	17.203	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA481192	20.819	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA494179	22.008	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA495475	9.461	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA511671	13.62	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA516444	8.718	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA517928	27.79	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA525303	14.401	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA525779	10.15	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA525889	9.493	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA529456	8.627	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA535520	10.351	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA554610	12.247	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA559405	10.519	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA561412	35.139	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA561790	10.404	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA566150	16.674	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA596797	12.596	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA596802	14.413	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA596803	10.022	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA605012	10.509	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA606319	17.934	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA606322	14.016	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA606323	12.913	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA624860	11.693	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA625854	15.611	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA629080	8.252	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA633096	10.306	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA638540	9.745	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA640131	9.754	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA640132	11.759	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA643438	9.594	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA648301	8.593	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA661303	10.03	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA674046	10.644	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA684572	10.586	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA716051	12.132	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA716237	11.199	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA716326	9.864	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA716333	10.422	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA716334	10.287	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA723054	11.022	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA724937	12.714	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA737113	17.14	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA750649	15.985	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA751234	11.22	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA757014	20.415	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA758370	10.693	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA761292	8.976	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA776258	10.736	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA783308	10.498	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA785166	8.99	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA790961	11.47	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA791315	10.754	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA794834	10.265	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA802049	13.994	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA802053	14.353	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA806785	18.75	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA813142	9.601	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA814870	11.598	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA833202	9.39	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA848121	12.721	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA857316	8.281	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA858805	12.87	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA885377	9.615	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA886097	9.612	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA912160	26.882	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA922503	10.588	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA931753	9.534	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA933625	10.512	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA949227	14.789	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA953419	10.232	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA974737	12.437	1
+gpt-oss-safeguard-120b	gpt-oss-safeguard-120b		PRJNA987608	8.344	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJDB12411	11.447	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJDB16700	6.275	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJDB19151	13.325	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJDB8937	7.337	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1015548	6.484	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1018551	11.513	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1018554	7.152	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1044781	8.171	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1044786	6.287	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1050300	5.944	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1053369	7.888	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1053374	7.936	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1055983	7.118	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1074004	8.592	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1079275	5.629	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1106028	7.911	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1112323	5.705	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1124053	6.483	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1129160	13.67	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1136873	7.032	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1138281	7.522	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1138285	14.718	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1138801	12.444	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1142581	6.876	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1147759	9.779	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1154239	5.966	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1165902	8.036	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1165906	11.341	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1165907	8.524	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1168602	6.77	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1168996	7.726	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1172690	8.577	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1180071	6.449	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1189139	7.957	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1192979	7.062	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1226523	17.055	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1226582	6.145	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1236297	6.066	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA1271459	5.721	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA174345	5.832	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA176941	7.519	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA186682	4.722	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA209324	7.087	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA210964	5.758	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA211593	6.281	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA224133	9.677	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA254520	5.885	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA272719	6.119	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA274888	5.755	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA277840	7.619	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA287644	8.062	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA295091	7.581	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA301696	6.209	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA304022	6.762	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA305733	7.662	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA319314	20.623	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA319316	12.954	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA319318	7.951	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA354330	7.425	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA357502	7.358	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA371677	6.73	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA384645	10.515	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA389285	5.848	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA394661	7.749	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA397381	4.776	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA414048	5.337	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA415950	6.996	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA417368	6.746	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA429044	5.859	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA453845	5.839	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA471243	6.872	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA472051	5.702	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA472158	6.497	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA472615	16.112	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA476580	4.19	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA476945	7.633	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA478998	8.797	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA481192	11.547	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA494179	15.815	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA495475	8.311	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA511671	7.062	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA516444	5.848	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA517928	23.646	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA525303	8.013	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA525779	9.791	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA525889	7.286	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA529456	5.988	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA535520	7.253	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA554610	6.395	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA559405	7.511	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA561412	18.337	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA561790	7.248	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA566150	8.973	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA596797	13.87	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA596802	10.911	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA596803	11.154	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA605012	8.991	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA606319	11.505	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA606322	12.736	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA606323	10.876	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA624860	7.621	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA625854	11.25	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA629080	7.128	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA633096	7.723	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA638540	6.27	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA640131	7.595	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA640132	6.108	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA643438	5.154	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA648301	5.411	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA661303	6.429	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA674046	5.144	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA684572	6.346	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA716051	8.622	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA716237	6.535	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA716326	7.057	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA716333	6.501	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA716334	7.283	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA723054	6.333	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA724937	7.216	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA737113	14.59	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA750649	13.074	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA751234	6.538	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA757014	11.082	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA758370	8.896	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA761292	7.133	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA776258	7.115	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA783308	6.019	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA785166	6.045	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA790961	6.039	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA791315	7.496	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA794834	7.697	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA802049	8.251	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA802053	8.723	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA806785	8.568	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA813142	6.189	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA814870	7.783	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA833202	6.362	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA848121	7.777	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA857316	6.177	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA858805	6.548	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA885377	6.735	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA886097	6.242	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA912160	14.937	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA922503	6.22	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA931753	4.786	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA933625	6.883	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA949227	15.429	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA953419	5.995	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA974737	8.293	1
+gpt-oss-safeguard-20b	gpt-oss-safeguard-20b		PRJNA987608	5.823	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJDB12411	77.975	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJDB16700	84.955	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJDB19151	65.084	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJDB8937	92.094	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1015548	86.735	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1018551	137.205	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1018554	78.497	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1044781	98.661	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1044786	72.974	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1050300	67.155	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1053369	124.192	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1053374	96.721	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1055983	84.845	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1074004	94.506	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1079275	95.87	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1106028	78.586	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1112323	44.497	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1124053	68.894	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1129160	206.085	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1136873	95.3	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1138281	44.571	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1138285	63.996	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1138801	84.169	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1142581	73.137	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1147759	76.857	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1154239	76.661	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1165902	90.378	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1165906	74.158	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1165907	81.964	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1168602	71.465	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1168996	74.74	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1172690	72.132	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1180071	69.207	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1189139	65.913	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1192979	81.735	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1226523	116.965	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1226582	74.924	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1236297	92.26	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA1271459	77.572	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA174345	73.905	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA176941	79.384	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA186682	75.801	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA209324	68.126	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA210964	64.258	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA211593	67.484	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA224133	180.216	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA254520	78.951	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA272719	69.367	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA274888	78.914	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA277840	73.211	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA287644	77.724	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA295091	84.395	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA301696	77.712	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA304022	71.427	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA305733	72.487	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA319314	228.278	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA319316	83.647	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA319318	85.149	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA354330	69.164	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA357502	60.13	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA371677	82.335	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA384645	81.994	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA389285	73.59	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA394661	82.827	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA397381	78.827	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA414048	66.38	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA415950	87.064	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA417368	89.717	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA429044	72.693	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA453845	72.266	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA471243	78.53	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA472051	73.599	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA472158	79.136	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA472615	53.229	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA476580	66.552	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA476945	75.882	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA478998	111.125	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA481192	48.184	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA494179	147.941	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA495475	101.394	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA511671	91.784	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA516444	70.761	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA517928	227.19	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA525303	147.181	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA525779	69.065	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA525889	61.355	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA529456	76.343	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA535520	78.345	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA554610	94.192	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA559405	78.747	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA561412	218.956	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA561790	88.761	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA566150	146.396	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA596797	89.654	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA596802	85.075	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA596803	83.129	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA605012	73.773	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA606319	115.168	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA606322	85.797	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA606323	85.262	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA624860	82.398	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA625854	59.599	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA629080	78.264	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA633096	78.544	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA638540	87.883	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA640131	79.003	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA640132	84.19	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA643438	78.727	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA648301	75.018	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA661303	79.01	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA674046	72.801	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA684572	74.135	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA716051	103.503	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA716237	88.49	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA716326	84.183	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA716333	75.702	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA716334	79.545	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA723054	83.557	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA724937	93.505	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA737113	130.947	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA750649	103.565	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA751234	85.928	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA757014	165.342	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA758370	74.289	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA761292	75.224	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA776258	75.489	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA783308	76.751	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA785166	79.582	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA790961	84.779	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA791315	73.365	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA794834	71.086	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA802049	128.53	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA802053	103.129	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA806785	78.43	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA813142	72.788	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA814870	81.161	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA833202	80.788	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA848121	82.546	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA857316	74.517	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA858805	73.925	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA885377	78.715	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA886097	66.084	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA912160	213.484	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA922503	70.061	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA931753	72.423	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA933625	79.205	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA949227	50.843	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA953419	74.431	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA974737	72.696	1
+meta/llama-3.3-70b	meta_llama-3_3-70b		PRJNA987608	71.273	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJDB12411	32.851	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJDB16700	25.831	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJDB19151	24.108	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJDB8937	28.715	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1015548	25.224	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1018551	31.598	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1018554	22.221	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1044781	56.059	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1044786	18.344	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1050300	21.823	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1053369	24.526	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1053374	38.011	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1055983	43.693	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1074004	35.649	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1079275	15.152	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1106028	31.348	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1112323	11.908	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1124053	39.269	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1129160	36.093	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1136873	21.035	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1138281	27.64	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1138285	39.926	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1138801	31.622	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1142581	35.12	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1147759	20.6	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1154239	13.874	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1165902	76.268	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1165906	56.514	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1165907	25.648	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1168602	21.153	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1168996	25.344	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1172690	42.485	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1180071	26.185	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1189139	31.96	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1192979	18.131	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1226523	34.37	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1226582	33.906	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1236297	20.717	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA1271459	51.232	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA174345	18.163	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA176941	25.262	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA186682	14.203	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA209324	34.696	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA210964	32.754	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA211593	18.609	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA224133	19.6	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA254520	18.82	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA272719	21.623	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA274888	15.481	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA277840	43.064	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA287644	23.389	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA295091	22.247	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA301696	26.565	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA304022	23.967	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA305733	21.162	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA319314	60.533	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA319316	30.309	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA319318	29.376	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA354330	17.131	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA357502	27.361	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA371677	22.84	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA384645	44.116	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA389285	22.589	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA394661	13.84	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA397381	20.876	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA414048	18.682	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA415950	21.947	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA417368	60.054	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA429044	16.52	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA453845	25.659	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA471243	28.645	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA472051	39.285	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA472158	11.571	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA472615	33.804	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA476580	19.836	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA476945	23.144	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA478998	19.476	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA481192	48.843	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA494179	59.46	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA495475	22.084	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA511671	22.179	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA516444	16.88	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA517928	52.637	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA525303	23.142	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA525779	40.597	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA525889	20.27	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA529456	14.958	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA535520	18.822	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA554610	27.688	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA559405	21.841	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA561412	46.673	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA561790	21.846	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA566150	26.04	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA596797	49.129	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA596802	24.311	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA596803	26.876	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA605012	35.485	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA606319	51.318	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA606322	27.262	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA606323	51.717	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA624860	29.84	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA625854	33.742	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA629080	21.158	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA633096	43.08	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA638540	17.325	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA640131	23.709	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA640132	24.72	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA643438	22.212	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA648301	22.829	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA661303	30.602	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA674046	27.944	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA684572	20.233	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA716051	24.435	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA716237	20.813	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA716326	17.061	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA716333	19.781	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA716334	38.146	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA723054	32.206	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA724937	17.865	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA737113	19.849	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA750649	24.95	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA751234	30.7	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA757014	24.364	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA758370	12.812	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA761292	16.876	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA776258	25.632	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA783308	18.1	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA785166	12.877	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA790961	19.403	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA791315	22.934	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA794834	25.818	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA802049	22.759	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA802053	20.204	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA806785	45.359	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA813142	27.18	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA814870	31.51	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA833202	21.08	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA848121	21.287	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA857316	17.916	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA858805	19.347	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA885377	12.887	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA886097	14.984	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA912160	34.65	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA922503	24.014	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA931753	14.58	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA933625	34.376	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA949227	23.907	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA953419	23.319	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA974737	35.534	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	high	PRJNA987608	28.3	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJDB12411	6.791	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJDB16700	5.857	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJDB19151	5.925	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJDB8937	7.379	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1015548	7.837	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1018551	11.891	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1018554	6.015	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1044781	7.926	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1044786	5.384	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1050300	5.423	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1053369	10.572	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1053374	8.707	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1055983	6.597	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1074004	7.743	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1079275	5.55	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1106028	6.787	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1112323	5.415	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1124053	6.241	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1129160	19.61	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1136873	7.818	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1138281	5.571	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1138285	7.073	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1138801	5.023	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1142581	5.25	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1147759	6.551	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1154239	5.787	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1165902	7.634	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1165906	5.936	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1165907	6.481	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1168602	6.018	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1168996	6.017	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1172690	5.919	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1180071	5.659	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1189139	5.546	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1192979	7.947	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1226523	12.702	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1226582	5.476	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1236297	6.793	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA1271459	6.398	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA174345	5.199	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA176941	6.257	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA186682	5.114	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA209324	5.276	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA210964	5.397	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA211593	5.774	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA224133	14.627	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA254520	5.709	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA272719	5.968	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA274888	5.512	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA277840	6.544	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA287644	6.183	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA295091	6.085	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA301696	6.231	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA304022	5.649	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA305733	5.779	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA319314	21.849	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA319316	7.659	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA319318	6.994	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA354330	5.355	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA357502	5.023	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA371677	6.627	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA384645	7.369	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA389285	5.818	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA394661	6.715	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA397381	5.352	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA414048	5.261	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA415950	8.157	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA417368	6.167	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA429044	5.033	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA453845	6.237	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA471243	6.8	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA472051	5.816	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA472158	5.796	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA472615	7.498	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA476580	5.736	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA476945	5.789	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA478998	10.234	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA481192	6.516	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA494179	11.617	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA495475	5.035	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA511671	8.46	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA516444	4.913	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA517928	22.312	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA525303	10.935	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA525779	5.082	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA525889	5.554	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA529456	6.246	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA535520	6.039	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA554610	7.641	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA559405	6.426	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA561412	21.552	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA561790	6.847	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA566150	12.633	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA596797	9.022	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA596802	7.679	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA596803	7.281	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA605012	6.932	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA606319	8.779	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA606322	7.329	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA606323	6.934	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA624860	6.795	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA625854	8.982	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA629080	5.181	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA633096	6.69	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA638540	6.274	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA640131	5.97	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA640132	7.336	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA643438	6.595	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA648301	5.32	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA661303	6.308	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA674046	5.52	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA684572	6.474	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA716051	8.95	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA716237	7.216	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA716326	7.25	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA716333	5.745	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA716334	6.689	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA723054	7.179	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA724937	7.536	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA737113	11.155	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA750649	9.469	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA751234	7.664	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA757014	15.556	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA758370	6.281	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA761292	5.789	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA776258	6.649	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA783308	5.947	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA785166	5.744	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA790961	6.682	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA791315	6.463	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA794834	6.106	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA802049	10.538	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA802053	7.839	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA806785	7.719	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA813142	5.206	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA814870	6.636	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA833202	6.224	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA848121	7.347	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA857316	5.457	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA858805	7.172	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA885377	5.844	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA886097	5.617	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA912160	18.847	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA922503	6.944	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA931753	5.61	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA933625	6.325	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA949227	7.072	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA953419	6.268	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA974737	7.106	1
+openai/gpt-oss-120b	openai_gpt-oss-120b	low	PRJNA987608	6.493	1
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJDB12411	19.820999999999998	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJDB16700	15.844	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJDB19151	15.0165	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJDB8937	18.047	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1015548	16.5305	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1018551	21.7445	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1018554	14.118	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1044781	31.9925	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1044786	11.864	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1050300	13.623000000000001	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1053369	17.549	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1053374	23.359	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1055983	25.145	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1074004	21.696	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1079275	10.350999999999999	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1106028	19.0675	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1112323	8.6615	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1124053	22.755	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1129160	27.8515	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1136873	14.4265	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1138281	16.6055	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1138285	23.4995	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1138801	18.322499999999998	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1142581	20.185	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1147759	13.575500000000002	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1154239	9.8305	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1165902	41.951	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1165906	31.225	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1165907	16.0645	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1168602	13.5855	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1168996	15.6805	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1172690	24.201999999999998	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1180071	15.921999999999999	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1189139	18.753	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1192979	13.039	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1226523	23.535999999999998	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1226582	19.691	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1236297	13.754999999999999	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA1271459	28.814999999999998	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA174345	11.681000000000001	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA176941	15.7595	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA186682	9.6585	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA209324	19.985999999999997	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA210964	19.075499999999998	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA211593	12.191500000000001	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA224133	17.113500000000002	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA254520	12.2645	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA272719	13.7955	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA274888	10.4965	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA277840	24.804	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA287644	14.786	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA295091	14.166	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA301696	16.398	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA304022	14.808	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA305733	13.4705	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA319314	41.191	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA319316	18.984	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA319318	18.185000000000002	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA354330	11.243	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA357502	16.192	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA371677	14.7335	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA384645	25.7425	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA389285	14.203499999999998	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA394661	10.2775	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA397381	13.114	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA414048	11.971499999999999	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA415950	15.052	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA417368	33.1105	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA429044	10.7765	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA453845	15.948	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA471243	17.7225	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA472051	22.5505	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA472158	8.6835	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA472615	20.651	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA476580	12.786	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA476945	14.4665	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA478998	14.855	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA481192	27.6795	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA494179	35.5385	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA495475	13.5595	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA511671	15.3195	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA516444	10.8965	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA517928	37.4745	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA525303	17.0385	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA525779	22.8395	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA525889	12.911999999999999	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA529456	10.602	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA535520	12.430499999999999	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA554610	17.6645	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA559405	14.133500000000002	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA561412	34.1125	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA561790	14.3465	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA566150	19.3365	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA596797	29.075499999999998	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA596802	15.995000000000001	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA596803	17.078500000000002	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA605012	21.2085	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA606319	30.048499999999997	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA606322	17.2955	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA606323	29.325499999999998	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA624860	18.3175	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA625854	21.362	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA629080	13.169500000000001	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA633096	24.884999999999998	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA638540	11.7995	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA640131	14.8395	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA640132	16.028	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA643438	14.4035	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA648301	14.0745	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA661303	18.455	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA674046	16.732	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA684572	13.3535	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA716051	16.6925	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA716237	14.0145	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA716326	12.1555	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA716333	12.763	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA716334	22.4175	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA723054	19.692500000000003	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA724937	12.700499999999998	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA737113	15.501999999999999	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA750649	17.2095	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA751234	19.182	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA757014	19.96	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA758370	9.5465	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA761292	11.3325	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA776258	16.1405	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA783308	12.0235	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA785166	9.310500000000001	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA790961	13.0425	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA791315	14.698500000000001	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA794834	15.962	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA802049	16.6485	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA802053	14.0215	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA806785	26.539	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA813142	16.193	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA814870	19.073	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA833202	13.652	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA848121	14.317	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA857316	11.6865	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA858805	13.259500000000001	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA885377	9.3655	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA886097	10.3005	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA912160	26.7485	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA922503	15.479	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA931753	10.095	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA933625	20.3505	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA949227	15.4895	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA953419	14.7935	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA974737	21.32	2
+openai/gpt-oss-120b	openai_gpt-oss-120b		PRJNA987608	17.3965	2
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJDB12411	26.218	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJDB16700	12.592	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJDB19151	21.341	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJDB8937	13.3	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1015548	10.937	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1018551	15.053	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1018554	20.602	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1044781	29.215	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1044786	15.566	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1050300	9.369	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1053369	18.131	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1053374	12.778	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1055983	11.192	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1074004	8.373	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1079275	9.574	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1106028	20.016	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1112323	15.538	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1124053	9.511	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1129160	25.506	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1136873	24.301	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1138281	57.374	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1138285	22.147	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1138801	27.559	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1142581	25.864	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1147759	15.72	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1154239	16.73	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1165902	18.226	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1165906	26.409	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1165907	13.502	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1168602	13.344	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1168996	11.067	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1172690	25.394	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1180071	19.297	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1189139	17.204	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1192979	15.301	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1226523	61.329	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1226582	36.542	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1236297	12.454	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA1271459	27.481	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA174345	10.481	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA176941	12.39	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA186682	14.761	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA209324	19.058	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA210964	18.418	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA211593	9.675	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA224133	22.723	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA254520	9.392	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA272719	14.498	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA274888	17.29	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA277840	34.709	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA287644	20.445	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA295091	29.385	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA301696	11.826	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA304022	32.977	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA305733	17.76	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA319314	37.329	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA319316	16.536	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA319318	16.78	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA354330	11.898	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA357502	23.601	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA371677	28.6	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA384645	25.125	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA389285	11.276	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA394661	13.986	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA397381	13.113	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA414048	11.718	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA415950	25.513	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA417368	31.16	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA429044	9.102	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA453845	29.109	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA471243	32.968	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA472051	22.795	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA472158	25.973	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA472615	24.168	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA476580	11.492	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA476945	8.581	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA478998	21.213	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA481192	14.499	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA494179	21.144	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA495475	14.692	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA511671	12.409	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA516444	8.944	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA517928	55.856	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA525303	13.87	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA525779	23.984	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA525889	11.755	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA529456	15.121	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA535520	15.016	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA554610	10.274	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA559405	11.33	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA561412	41.466	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA561790	14.447	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA566150	17.603	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA596797	28.73	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA596802	22.269	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA596803	23.44	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA605012	30.418	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA606319	14.281	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA606322	52.04	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA606323	17.985	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA624860	9.717	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA625854	17.744	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA629080	15.255	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA633096	28.552	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA638540	18.155	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA640131	19.291	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA640132	8.83	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA643438	8.968	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA648301	12.706	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA661303	20.913	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA674046	16.355	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA684572	10.564	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA716051	10.634	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA716237	18.645	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA716326	9.166	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA716333	18.101	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA716334	16.787	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA723054	8.536	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA724937	17.692	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA737113	16.439	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA750649	15.981	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA751234	9.217	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA757014	25.748	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA758370	22.594	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA761292	13.813	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA776258	10.625	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA783308	24.139	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA785166	9.064	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA790961	12.331	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA791315	17.789	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA794834	16.239	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA802049	15.015	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA802053	10.166	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA806785	27.113	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA813142	29.299	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA814870	17.004	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA833202	9.247	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA848121	16.908	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA857316	7.339	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA858805	12.512	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA885377	15.175	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA886097	8.819	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA912160	18.041	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA922503	10.726	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA931753	15.791	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA933625	12.968	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA949227	32.285	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA953419	10.312	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA974737	26.757	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	high	PRJNA987608	27.342	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJDB12411	3.447	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJDB16700	3.213	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJDB19151	2.755	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJDB8937	3.627	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1015548	4.142	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1018551	6.479	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1018554	3.303	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1044781	4.02	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1044786	2.937	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1050300	3.193	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1053369	5.328	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1053374	4.86	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1055983	3.776	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1074004	4.029	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1079275	3.135	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1106028	3.313	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1112323	2.16	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1124053	3.295	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1129160	10.574	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1136873	4.292	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1138281	4.419	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1138285	2.995	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1138801	3.106	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1142581	3.092	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1147759	3.564	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1154239	3.185	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1165902	3.38	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1165906	3.102	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1165907	3.747	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1168602	3.106	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1168996	2.881	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1172690	2.891	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1180071	2.999	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1189139	3.181	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1192979	3.99	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1226523	5.928	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1226582	2.97	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1236297	3.461	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA1271459	3.42	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA174345	2.738	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA176941	3.385	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA186682	2.698	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA209324	3.235	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA210964	2.578	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA211593	3.142	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA224133	7.816	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA254520	2.768	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA272719	3.155	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA274888	2.699	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA277840	2.917	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA287644	3.557	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA295091	3.111	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA301696	3.115	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA304022	3.525	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA305733	3.391	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA319314	13.479	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA319316	3.14	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA319318	3.559	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA354330	2.744	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA357502	2.692	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA371677	3.115	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA384645	3.769	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA389285	3.082	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA394661	3.656	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA397381	2.962	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA414048	2.86	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA415950	4.261	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA417368	2.664	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA429044	2.775	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA453845	3.253	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA471243	3.545	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA472051	2.462	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA472158	3.032	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA472615	4.732	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA476580	3.143	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA476945	3.073	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA478998	8.024	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA481192	2.576	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA494179	6.322	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA495475	2.853	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA511671	4.43	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA516444	2.604	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA517928	12.846	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA525303	5.859	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA525779	3.044	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA525889	2.563	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA529456	3.326	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA535520	3.137	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA554610	4.755	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA559405	3.77	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA561412	11.026	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA561790	3.797	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA566150	6.454	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA596797	4.373	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA596802	3.736	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA596803	5.155	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA605012	3.193	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA606319	5.24	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA606322	4.599	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA606323	4.353	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA624860	4.349	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA625854	3.35	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA629080	2.779	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA633096	3.329	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA638540	3.272	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA640131	2.924	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA640132	3.935	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA643438	3.449	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA648301	2.873	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA661303	3.546	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA674046	3.121	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA684572	3.338	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA716051	4.567	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA716237	3.859	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA716326	3.79	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA716333	3.115	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA716334	3.542	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA723054	4.011	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA724937	3.723	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA737113	6.859	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA750649	5.244	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA751234	3.797	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA757014	8.734	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA758370	3.106	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA761292	2.924	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA776258	3.579	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA783308	3.629	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA785166	2.991	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA790961	3.345	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA791315	2.909	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA794834	3.455	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA802049	5.691	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA802053	4.67	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA806785	3.824	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA813142	2.74	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA814870	3.427	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA833202	3.263	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA848121	3.706	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA857316	3.115	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA858805	3.658	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA885377	3.034	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA886097	2.696	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA912160	10.507	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA922503	3.771	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA931753	2.66	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA933625	3.141	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA949227	3.916	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA953419	3.306	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA974737	2.666	1
+openai/gpt-oss-20b	openai_gpt-oss-20b	low	PRJNA987608	2.673	1
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJDB12411	14.8325	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJDB16700	7.9025	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJDB19151	12.048	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJDB8937	8.4635	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1015548	7.5395	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1018551	10.766	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1018554	11.9525	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1044781	16.6175	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1044786	9.2515	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1050300	6.281	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1053369	11.7295	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1053374	8.819	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1055983	7.484	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1074004	6.201	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1079275	6.3545	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1106028	11.664499999999999	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1112323	8.849	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1124053	6.403	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1129160	18.04	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1136873	14.296499999999998	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1138281	30.8965	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1138285	12.571	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1138801	15.3325	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1142581	14.478	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1147759	9.642	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1154239	9.9575	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1165902	10.802999999999999	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1165906	14.7555	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1165907	8.624500000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1168602	8.225	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1168996	6.974	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1172690	14.142499999999998	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1180071	11.148	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1189139	10.1925	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1192979	9.6455	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1226523	33.6285	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1226582	19.756	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1236297	7.9575000000000005	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA1271459	15.450500000000002	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA174345	6.6095	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA176941	7.8875	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA186682	8.7295	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA209324	11.1465	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA210964	10.498	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA211593	6.4085	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA224133	15.269499999999999	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA254520	6.08	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA272719	8.8265	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA274888	9.994499999999999	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA277840	18.813000000000002	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA287644	12.001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA295091	16.248	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA301696	7.4705	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA304022	18.250999999999998	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA305733	10.575500000000002	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA319314	25.404	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA319316	9.838000000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA319318	10.169500000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA354330	7.321	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA357502	13.1465	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA371677	15.857500000000002	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA384645	14.447	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA389285	7.179	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA394661	8.821	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA397381	8.0375	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA414048	7.289	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA415950	14.887	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA417368	16.912	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA429044	5.9385	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA453845	16.181	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA471243	18.256500000000003	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA472051	12.6285	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA472158	14.5025	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA472615	14.45	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA476580	7.317500000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA476945	5.827	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA478998	14.618500000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA481192	8.5375	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA494179	13.732999999999999	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA495475	8.7725	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA511671	8.4195	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA516444	5.774000000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA517928	34.351	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA525303	9.8645	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA525779	13.514000000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA525889	7.159000000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA529456	9.2235	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA535520	9.0765	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA554610	7.5145	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA559405	7.55	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA561412	26.246000000000002	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA561790	9.122	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA566150	12.028500000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA596797	16.5515	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA596802	13.0025	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA596803	14.297500000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA605012	16.8055	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA606319	9.7605	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA606322	28.319499999999998	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA606323	11.169	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA624860	7.033	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA625854	10.547	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA629080	9.017	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA633096	15.9405	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA638540	10.7135	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA640131	11.1075	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA640132	6.3825	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA643438	6.2085	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA648301	7.7895	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA661303	12.2295	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA674046	9.738	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA684572	6.9510000000000005	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA716051	7.6005	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA716237	11.251999999999999	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA716326	6.478	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA716333	10.608	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA716334	10.1645	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA723054	6.2735	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA724937	10.7075	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA737113	11.649000000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA750649	10.6125	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA751234	6.507000000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA757014	17.241	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA758370	12.850000000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA761292	8.368500000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA776258	7.102	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA783308	13.884	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA785166	6.0275	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA790961	7.838	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA791315	10.349	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA794834	9.847000000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA802049	10.353	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA802053	7.418	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA806785	15.468499999999999	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA813142	16.0195	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA814870	10.2155	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA833202	6.255	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA848121	10.307	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA857316	5.227	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA858805	8.085	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA885377	9.1045	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA886097	5.7575	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA912160	14.274000000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA922503	7.2485	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA931753	9.2255	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA933625	8.0545	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA949227	18.100499999999997	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA953419	6.808999999999999	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA974737	14.711500000000001	2
+openai/gpt-oss-20b	openai_gpt-oss-20b		PRJNA987608	15.0075	2
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJDB12411	3.46	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJDB16700	2.706	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJDB19151	2.576	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJDB8937	4.745	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1015548	4.67	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1018551	7.801	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1018554	3.459	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1044781	3.566	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1044786	3.199	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1050300	2.865	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1053369	6.444	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1053374	4.839	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1055983	3.589	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1074004	4.029	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1079275	2.98	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1106028	3.189	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1112323	2.098	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1124053	3.351	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1129160	16.736	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1136873	4.916	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1138281	2.226	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1138285	2.514	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1138801	2.768	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1142581	2.983	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1147759	3.44	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1154239	2.9	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1165902	3.526	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1165906	2.886	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1165907	3.477	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1168602	3.142	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1168996	3.114	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1172690	2.978	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1180071	2.841	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1189139	2.825	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1192979	4.263	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1226523	5.857	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1226582	2.998	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1236297	3.434	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA1271459	3.477	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA174345	2.612	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA176941	3.351	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA186682	2.612	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA209324	2.721	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA210964	2.572	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA211593	2.886	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA224133	10.642	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA254520	3.08	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA272719	3.412	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA274888	2.642	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA277840	2.885	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA287644	3.428	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA295091	2.929	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA301696	3.412	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA304022	2.975	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA305733	3.043	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA319314	19.089	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA319316	3.169	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA319318	4.189	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA354330	2.618	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA357502	2.416	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA371677	3.326	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA384645	3.921	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA389285	3.206	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA394661	4.008	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA397381	2.658	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA414048	2.588	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA415950	4.715	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA417368	3.347	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA429044	2.742	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA453845	3.202	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA471243	3.564	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA472051	3.083	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA472158	3.093	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA472615	4.363	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA476580	3.319	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA476945	3.046	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA478998	6.813	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA481192	2.146	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA494179	7.991	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA495475	2.427	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA511671	4.789	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA516444	2.493	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA517928	19.165	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA525303	7.833	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA525779	2.913	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA525889	2.508	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA529456	3.096	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA535520	2.856	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA554610	4.497	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA559405	3.539	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA561412	14.577	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA561790	4.0	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA566150	8.794	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA596797	4.912	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA596802	3.654	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA596803	3.965	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA605012	2.935	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA606319	5.62	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA606322	4.197	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA606323	4.081	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA624860	3.782	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA625854	2.276	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA629080	2.555	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA633096	3.824	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA638540	3.427	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA640131	2.996	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA640132	4.358	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA643438	3.573	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA648301	2.838	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA661303	3.569	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA674046	2.947	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA684572	3.526	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA716051	5.421	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA716237	4.299	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA716326	4.324	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA716333	3.177	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA716334	3.74	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA723054	4.011	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA724937	4.68	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA737113	7.029	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA750649	5.985	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA751234	4.058	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA757014	11.921	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA758370	3.163	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA761292	3.186	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA776258	3.716	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA783308	3.273	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA785166	2.967	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA790961	3.493	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA791315	3.003	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA794834	3.543	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA802049	6.938	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA802053	4.716	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA806785	3.606	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA813142	2.984	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA814870	3.532	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA833202	2.969	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA848121	4.112	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA857316	2.895	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA858805	4.097	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA885377	3.156	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA886097	2.738	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA912160	15.759	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA922503	4.073	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA931753	3.127	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA933625	3.898	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA949227	2.23	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA953419	3.478	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA974737	2.734	1
+qwen3-30b-a3b-instruct-2507	qwen3-30b-a3b-instruct-2507		PRJNA987608	3.258	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJDB12411	21.707	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJDB16700	22.347	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJDB19151	29.125	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJDB8937	27.497	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1015548	21.541	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1018551	39.568	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1018554	24.283	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1044781	28.305	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1044786	16.705	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1050300	14.825	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1053369	30.8	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1053374	30.887	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1055983	26.263	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1074004	18.733	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1079275	16.912	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1106028	24.013	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1112323	16.098	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1124053	16.632	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1129160	35.966	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1136873	22.254	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1138281	24.542	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1138285	35.108	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1138801	25.345	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1142581	32.249	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1147759	22.037	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1154239	21.094	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1165902	36.951	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1165906	40.805	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1165907	21.668	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1168602	29.239	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1168996	21.477	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1172690	21.113	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1180071	21.473	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1189139	20.735	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1192979	23.221	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1226523	52.451	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1226582	19.674	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1236297	20.453	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA1271459	19.781	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA174345	15.835	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA176941	22.215	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA186682	15.538	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA209324	17.629	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA210964	20.554	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA211593	18.494	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA224133	22.352	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA254520	17.713	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA272719	21.02	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA274888	19.974	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA277840	26.109	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA287644	23.335	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA295091	30.268	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA301696	18.115	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA304022	16.999	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA305733	21.55	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA319314	57.253	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA319316	27.804	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA319318	23.89	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA354330	15.446	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA357502	27.939	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA371677	19.887	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA384645	49.647	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA389285	20.637	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA394661	23.012	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA397381	15.687	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA414048	15.301	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA415950	23.195	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA417368	33.748	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA429044	19.801	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA453845	22.661	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA471243	26.03	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA472051	20.852	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA472158	20.441	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA472615	39.33	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA476580	16.169	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA476945	17.442	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA478998	31.07	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA481192	13.853	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA494179	37.46	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA495475	19.601	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA511671	20.568	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA516444	14.036	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA517928	78.281	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA525303	20.921	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA525779	21.612	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA525889	17.699	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA529456	19.781	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA535520	18.857	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA554610	16.748	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA559405	20.993	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA561412	80.261	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA561790	20.679	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA566150	26.59	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA596797	42.948	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA596802	44.347	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA596803	36.842	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA605012	23.554	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA606319	25.972	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA606322	23.191	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA606323	28.743	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA624860	17.516	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA625854	20.644	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA629080	20.15	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA633096	22.983	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA638540	19.585	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA640131	22.588	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA640132	19.882	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA643438	21.296	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA648301	18.932	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA661303	21.669	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA674046	15.1	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA684572	27.206	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA716051	29.73	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA716237	44.443	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA716326	23.392	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA716333	21.772	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA716334	20.508	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA723054	18.737	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA724937	31.495	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA737113	36.471	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA750649	29.725	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA751234	22.91	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA757014	38.825	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA758370	42.099	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA761292	19.199	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA776258	19.714	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA783308	19.875	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA785166	18.474	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA790961	21.413	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA791315	17.377	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA794834	24.245	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA802049	25.364	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA802053	22.724	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA806785	44.652	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA813142	24.015	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA814870	20.151	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA833202	17.132	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA848121	22.548	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA857316	16.137	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA858805	17.581	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA885377	18.868	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA886097	19.71	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA912160	44.705	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA922503	20.765	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA931753	17.154	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA933625	19.063	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA949227	10.981	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA953419	16.015	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA974737	27.22	1
+qwen3-30b-a3b-thinking-2507	qwen3-30b-a3b-thinking-2507		PRJNA987608	21.191	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJDB12411	4.338	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJDB16700	3.622	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJDB19151	3.436	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJDB8937	5.754	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1015548	5.699	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1018551	8.656	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1018554	4.395	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1044781	4.489	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1044786	4.126	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1050300	3.777	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1053369	7.384	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1053374	5.856	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1055983	4.507	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1074004	4.968	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1079275	3.97	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1106028	4.107	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1112323	2.819	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1124053	4.25	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1129160	15.651	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1136873	5.871	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1138281	2.949	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1138285	3.37	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1138801	3.669	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1142581	3.918	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1147759	4.368	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1154239	3.836	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1165902	4.364	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1165906	3.83	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1165907	4.386	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1168602	4.014	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1168996	3.993	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1172690	3.924	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1180071	3.731	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1189139	3.702	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1192979	5.261	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1226523	6.841	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1226582	3.923	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1236297	4.375	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA1271459	4.407	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA174345	3.503	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA176941	4.248	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA186682	3.505	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA209324	3.639	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA210964	3.472	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA211593	3.837	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA224133	11.022	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA254520	3.972	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA272719	4.34	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA274888	3.533	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA277840	3.843	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA287644	4.356	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA295091	3.858	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA301696	4.355	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA304022	3.925	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA305733	3.972	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA319314	17.239	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA319316	4.041	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA319318	5.18	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA354330	3.508	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA357502	3.263	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA371677	4.225	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA384645	4.872	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA389285	4.138	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA394661	4.979	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA397381	3.561	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA414048	3.494	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA415950	5.763	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA417368	4.249	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA429044	3.695	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA453845	4.145	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA471243	4.49	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA472051	3.981	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA472158	3.991	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA472615	5.379	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA476580	4.205	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA476945	3.972	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA478998	7.717	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA481192	2.889	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA494179	8.749	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA495475	3.258	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA511671	5.783	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA516444	3.41	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA517928	17.348	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA525303	8.615	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA525779	3.907	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA525889	3.417	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA529456	3.982	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA535520	3.844	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA554610	5.5	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA559405	4.462	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA561412	14.07	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA561790	4.954	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA566150	9.489	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA596797	5.893	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA596802	4.634	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA596803	4.924	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA605012	3.895	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA606319	6.593	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA606322	5.178	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA606323	5.091	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA624860	4.702	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA625854	3.087	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA629080	3.452	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA633096	4.848	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA638540	4.369	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA640131	3.944	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA640132	5.374	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA643438	4.514	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA648301	3.769	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA661303	4.502	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA674046	3.91	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA684572	4.459	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA716051	6.408	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA716237	5.312	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA716326	5.326	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA716333	4.121	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA716334	4.669	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA723054	4.999	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA724937	5.669	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA737113	7.896	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA750649	6.921	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA751234	5.068	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA757014	12.042	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA758370	4.052	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA761292	4.066	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA776258	4.655	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA783308	4.187	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA785166	3.92	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA790961	4.417	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA791315	3.953	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA794834	4.487	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA802049	7.828	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA802053	5.745	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA806785	4.545	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA813142	3.96	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA814870	4.465	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA833202	3.908	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA848121	5.023	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA857316	3.8	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA858805	4.977	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA885377	4.003	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA886097	3.615	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA912160	14.604	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA922503	4.948	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA931753	3.979	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA933625	4.776	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA949227	2.951	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA953419	4.378	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA974737	3.587	1
+qwen3-next-80b-a3b-instruct	qwen3-next-80b-a3b-instruct		PRJNA987608	4.131	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJDB12411	63.166	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJDB16700	53.692	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJDB19151	50.355	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJDB8937	29.287	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1015548	30.073	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1018551	41.093	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1018554	30.708	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1044781	38.706	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1044786	22.001	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1050300	33.938	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1053369	30.988	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1053374	42.794	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1055983	52.497	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1074004	30.108	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1079275	34.369	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1106028	97.095	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1112323	16.224	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1124053	22.309	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1129160	36.1	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1136873	26.398	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1138281	34.044	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1138285	29.978	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1138801	36.709	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1142581	44.771	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1147759	33.239	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1154239	22.59	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1165902	53.664	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1165906	100.719	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1165907	45.88	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1168602	52.77	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1168996	32.258	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1172690	37.981	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1180071	35.301	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1189139	44.847	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1192979	31.418	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1226523	73.156	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1226582	29.103	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1236297	29.222	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA1271459	26.091	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA174345	24.661	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA176941	31.947	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA186682	28.962	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA209324	35.198	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA210964	25.554	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA211593	24.446	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA224133	38.504	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA254520	25.442	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA272719	22.191	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA274888	27.277	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA277840	37.75	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA287644	29.731	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA295091	45.95	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA301696	27.382	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA304022	79.595	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA305733	28.532	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA319314	41.111	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA319316	77.978	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA319318	37.094	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA354330	43.03	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA357502	39.287	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA371677	19.443	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA384645	47.655	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA389285	27.121	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA394661	23.556	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA397381	26.075	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA414048	32.841	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA415950	26.055	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA417368	42.54	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA429044	33.781	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA453845	40.505	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA471243	32.88	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA472051	19.449	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA472158	45.363	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA472615	140.871	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA476580	33.59	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA476945	31.704	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA478998	28.492	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA481192	26.787	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA494179	69.166	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA495475	47.406	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA511671	42.278	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA516444	30.013	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA517928	148.865	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA525303	39.211	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA525779	42.179	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA525889	27.682	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA529456	31.899	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA535520	31.229	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA554610	32.11	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA559405	24.628	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA561412	49.705	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA561790	32.85	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA566150	30.608	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA596797	41.562	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA596802	70.82	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA596803	34.527	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA605012	22.305	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA606319	66.148	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA606322	38.696	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA606323	19.18	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA624860	28.834	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA625854	33.133	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA629080	39.563	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA633096	22.214	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA638540	31.262	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA640131	28.345	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA640132	31.679	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA643438	31.501	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA648301	37.143	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA661303	18.065	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA674046	20.255	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA684572	38.169	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA716051	45.209	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA716237	41.656	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA716326	39.401	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA716333	26.078	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA716334	33.072	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA723054	21.963	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA724937	26.534	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA737113	47.363	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA750649	46.597	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA751234	49.584	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA757014	49.511	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA758370	66.04	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA761292	38.189	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA776258	29.594	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA783308	25.348	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA785166	26.166	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA790961	50.669	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA791315	33.75	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA794834	69.682	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA802049	35.1	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA802053	41.553	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA806785	48.579	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA813142	27.002	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA814870	59.429	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA833202	24.327	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA848121	37.222	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA857316	22.07	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA858805	35.552	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA885377	29.103	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA886097	29.931	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA912160	61.35	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA922503	24.509	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA931753	23.169	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA933625	22.862	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA949227	21.51	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA953419	20.404	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA974737	40.965	1
+qwen3-next-80b-a3b-thinking	qwen3-next-80b-a3b-thinking		PRJNA987608	17.561	1
