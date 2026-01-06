@@ -9,3 +9,4 @@ logs
 ./input
 ./output
 out
+.DS_Store

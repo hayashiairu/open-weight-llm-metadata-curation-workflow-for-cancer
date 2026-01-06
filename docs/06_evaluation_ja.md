@@ -33,8 +33,8 @@ python scripts/run_eval_pipeline.py \
   --category aba
 ```
 
-> Note: 2025-12 対応で、集計TSVに存在しないID（Step6失敗など）はデフォルトで「誤判定」として評価に含まれます。
-> 従来どおり除外したい場合は `scripts/eval_llm_outputs.py --ignore-missing` を指定してください。
+> Note: 正解ラベルの参照ファイルには存在し、LLM出力集計TSVファイルには存在しないID（Step6失敗など）はデフォルトで「誤判定」として評価に含まれるように、設定しています。除外したい場合は `scripts/eval_llm_outputs.py --ignore-missing` を指定してください。
+> 検索時のキーワードが変わる場合は、コマンドやファイル名、カラムの `aba` の部分を対象の検索名に合わせて変更する必要があります。
 
 ## 個別実行（README記載コマンド）
 ```bash

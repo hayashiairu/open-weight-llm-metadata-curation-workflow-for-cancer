@@ -33,8 +33,8 @@ python scripts/run_eval_pipeline.py \
   --category aba
 ```
 
-> Note: As of 2025-12, IDs missing in the aggregated TSV (e.g., Step6 failures) are counted as misclassifications by default.
-> To exclude them, add `scripts/eval_llm_outputs.py --ignore-missing`.
+> Note: IDs present in the ground-truth reference file but missing in the aggregated LLM output TSV (e.g., Step6 failures) are counted as misclassifications by default. To exclude them, use `scripts/eval_llm_outputs.py --ignore-missing`.
+> If the search keyword changes, update the `aba` parts in commands, filenames, and columns to match the target keyword.
 
 ## Run individually (commands from README)
 ```bash

@@ -9,6 +9,38 @@
 
 # 03_config_ja.md
 
+## 必須となる記述（最低限）
+### config.yaml
+- **検索条件の指定（いずれか）**
+  - `search.keywords` を指定（例: `Organism`, `Category1` など）
+  - もしくは `search.bioproject_term` と `search.gse_term` を直接指定
+- **LLM設定（いずれか）**
+  - `llm.models` に最低1件の `name` を定義
+  - もしくは `llm.model` を指定（未指定の場合は `local-model` を既定値として使用）
+
+### config/prompts.yaml（変更する場合に書くべき内容）
+- Step6（プロジェクト分類）/Step8（表マークダウン作成）のプロンプトは `config/prompts.yaml` に定義された内容が使用される。
+- ファイルを置き換えるのではなく、**このファイル内の指示を編集すると使用するプロンプトが変わる**。プロンプトを変更したい場合はまず `config/prompts.yaml` を参照する。
+- `config/prompts.yaml` を置かない場合は **内蔵デフォルト** が使われます。
+- **どのステップのテンプレートを使うか** を `step6` / `step8` で指定する。
+  - Step6を使うなら `step6.template` が必須。
+  - Step8を使うなら `step8.template` が必須。
+- `system` は **推奨**（空でも実行は可能だが、品質が落ちる可能性がある）。
+- **書き換えるべき箇所**:
+  - 分類基準を変えたい → `step6.template` を編集
+  - 出力形式/項目を変えたい → `step8.template` を編集
+  - LLMの役割や前提を変えたい → `step6.system` / `step8.system` を編集
+
+例（構造の最低限）:
+```yaml
+step6:
+  system: "<任意: 役割や出力制約>"
+  template: "<必須: Step6の本文テンプレート>"
+step8:
+  system: "<任意: 役割や出力制約>"
+  template: "<必須: Step8の本文テンプレート>"
+```
+
 ## 先に要点
 - 基本的に変更するのは **検索式（`search.keywords`）** だけでOK。
 - それ以外は **デフォルトのままでも実行可能**。
@@ -45,10 +77,11 @@
 
 ## LLM 並列実行（Step6/Step8）
 ### 目的
-- Step6/Step8 の LLM 推論を並列化し、待ち行列を短くする。
+- Step6/Step8 の LLM 推論を並列化して実行できる機能。ただし、速度は向上しない可能性がある。
 
 ### 前提
 - `llm.concurrency` を 2 以上にするとプロジェクト単位で並列実行。
+- 単一のMac環境では並列化しても速度が向上しない場合があるため、まずは単一モデルでの実行を推奨する。
 - LM Studio で真の並列処理を狙う場合は **複数インスタンス（model ID が異なる）** のロードが必要。
 - 並列実行時はプロジェクト間の処理順が非決定になり、`vote_mode` の順序は保証されない。
 
@@ -98,36 +131,6 @@ llm:
 LLM_CONCURRENCY=4 \
 LLM_PARALLEL_MODELS=openai/gpt-oss-20b,openai/gpt-oss-20b:2,openai/gpt-oss-20b:3,openai/gpt-oss-20b:4 \
 python steps/step6_classify.py
-```
-
-## 必須となる記述（最低限）
-### config.yaml
-- **検索条件の指定（いずれか）**
-  - `search.keywords` を指定（例: `Organism`, `Category1` など）
-  - もしくは `search.bioproject_term` と `search.gse_term` を直接指定
-- **LLM設定（いずれか）**
-  - `llm.models` に最低1件の `name` を定義
-  - もしくは `llm.model` を指定（未指定の場合は `local-model` を既定値として使用）
-
-### config/prompts.yaml（変更する場合に書くべき内容）
-- `config/prompts.yaml` を置かない場合は **内蔵デフォルト** が使われます。
-- **どのステップのテンプレートを使うか** を `step6` / `step8` で指定する。
-  - Step6を使うなら `step6.template` が必須。
-  - Step8を使うなら `step8.template` が必須。
-- `system` は **推奨**（空でも実行は可能だが、品質が落ちる可能性がある）。
-- **書き換えるべき箇所**:
-  - 分類基準を変えたい → `step6.template` を編集
-  - 出力形式/項目を変えたい → `step8.template` を編集
-  - LLMの役割や前提を変えたい → `step6.system` / `step8.system` を編集
-
-例（構造の最低限）:
-```yaml
-step6:
-  system: "<任意: 役割や出力制約>"
-  template: "<必須: Step6の本文テンプレート>"
-step8:
-  system: "<任意: 役割や出力制約>"
-  template: "<必須: Step8の本文テンプレート>"
 ```
 
 ## APIキーの扱い

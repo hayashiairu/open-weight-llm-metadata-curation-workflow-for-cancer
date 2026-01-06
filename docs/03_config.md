@@ -9,6 +9,27 @@
 
 # 03_config.md
 
+## Minimum required settings
+### config.yaml
+- **Search condition (either)**
+  - Set `search.keywords` (e.g., `Organism`, `Category1`, etc.)
+  - Or set `search.bioproject_term` and `search.gse_term` directly
+- **LLM setting (either)**
+  - Define at least one `name` in `llm.models`
+  - Or set `llm.model` (defaults to `local-model` if not set)
+
+### config/prompts.yaml (only when you want to override)
+- Prompts used for Step6 (project classification) and Step8 (table markdown generation) are read from `config/prompts.yaml`.
+- Rather than replacing the file, **editing the instructions inside this file changes the prompts in use**. If you want to change prompts, refer to `config/prompts.yaml` first.
+- If `config/prompts.yaml` is absent, **built-in defaults** are used.
+- Specify which step templates to use under `step6` / `step8`.
+  - If you use Step6, `step6.template` is required.
+  - If you use Step8, `step8.template` is required.
+- `system` is **recommended** (execution works without it, but quality may degrade).
+- **What to edit**:
+  - Change classification criteria → edit `step6.template`
+  - Change output format/fields → edit `step8.template`
+
 ## Key points first
 - In most cases, you only need to change **search terms (`search.keywords`)**.
 - Everything else can run with **defaults**.
@@ -45,10 +66,11 @@
 
 ## LLM Parallel Execution (Step6/Step8)
 ### Purpose
-- Run LLM inference in parallel to reduce queue time in Step6/Step8.
+- Parallel LLM inference is available for Step6/Step8, but it may not improve speed.
 
 ### Assumptions
 - Set `llm.concurrency` to 2+ to enable project-level parallelism.
+- On a single Mac, speedups are not guaranteed; when only one model instance is loaded, requests can queue up. Start with a single model run.
 - For true parallelism on LM Studio, load **multiple instances with different model IDs**.
 - In parallel mode, project ordering is non-deterministic and `vote_mode` ordering is not guaranteed.
 
@@ -100,24 +122,6 @@ LLM_PARALLEL_MODELS=openai/gpt-oss-20b,openai/gpt-oss-20b:2,openai/gpt-oss-20b:3
 python steps/step6_classify.py
 ```
 
-## Minimum required settings
-### config.yaml
-- **Search condition (either)**
-  - Set `search.keywords` (e.g., `Organism`, `Category1`, etc.)
-  - Or set `search.bioproject_term` and `search.gse_term` directly
-- **LLM setting (either)**
-  - Define at least one `name` in `llm.models`
-  - Or set `llm.model` (defaults to `local-model` if not set)
-
-### config/prompts.yaml (only when you want to override)
-- If `config/prompts.yaml` is absent, **built-in defaults** are used.
-- Specify which step templates to use under `step6` / `step8`.
-  - If you use Step6, `step6.template` is required.
-  - If you use Step8, `step8.template` is required.
-- `system` is **recommended** (execution works without it, but quality may degrade).
-- **What to edit**:
-  - Change classification criteria → edit `step6.template`
-  - Change output format/fields → edit `step8.template`
   - Change role/instructions → edit `step6.system` / `step8.system`
 
 Example (minimum structure):
