@@ -29,6 +29,17 @@
 - **What to edit**:
   - Change classification criteria → edit `step6.template`
   - Change output format/fields → edit `step8.template`
+  - Change role/instructions → edit `step6.system` / `step8.system`
+
+Example (minimum structure):
+```yaml
+step6:
+  system: "<optional: role and output constraints>"
+  template: "<required: Step6 prompt template>"
+step8:
+  system: "<optional: role and output constraints>"
+  template: "<required: Step8 prompt template>"
+```
 
 ## Key points first
 - In most cases, you only need to change **search terms (`search.keywords`)**.
@@ -120,18 +131,6 @@ llm:
 LLM_CONCURRENCY=4 \
 LLM_PARALLEL_MODELS=openai/gpt-oss-20b,openai/gpt-oss-20b:2,openai/gpt-oss-20b:3,openai/gpt-oss-20b:4 \
 python steps/step6_classify.py
-```
-
-  - Change role/instructions → edit `step6.system` / `step8.system`
-
-Example (minimum structure):
-```yaml
-step6:
-  system: "<optional: role and output constraints>"
-  template: "<required: Step6 prompt template>"
-step8:
-  system: "<optional: role and output constraints>"
-  template: "<required: Step8 prompt template>"
 ```
 
 ## API keys

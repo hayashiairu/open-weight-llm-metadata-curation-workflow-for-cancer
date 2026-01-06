@@ -18,7 +18,7 @@
 
 ## Step6: 既存データで分類を再実行
 ```bash
-# モデルを変えて分類タスクの実行（ローカルモデル, LM-stdioで準備して実行）
+# モデルを変えて分類タスクの実行（ローカルモデル, LM Studioで準備して実行）
 export WF_OUT_BASE="$(pwd)/out/20251207_004210"
 python steps/step6_classify.py
 
@@ -26,12 +26,12 @@ python steps/step6_classify.py
 # `config.yaml` の `llm.models` 先頭（または `llm.model` の値）が既定で選ばれます。
 # 特定のローカルモデルを明示したい場合だけ `export WF_MODEL_NAME="<model_name>"` を付けてください。
 
-# モデルを変えて分類タスクの実行、クローズドモデル（OpenAI, comfig.yamlにモデル名と設定を保存）
+# モデルを変えて分類タスクの実行、クローズドモデル（OpenAI, config.yamlにモデル名と設定を保存）
 export WF_OUT_BASE="$(pwd)/out/20251207_004210"
 export WF_MODEL_NAME="gpt-4o-mini-2024-07-18"
 python steps/step6_classify.py
 
-# モデルを変えて分類タスクの実行、クローズドモデル（Gemini, comfig.yamlにモデル名と設定を保存）
+# モデルを変えて分類タスクの実行、クローズドモデル（Gemini, config.yamlにモデル名と設定を保存）
 export WF_OUT_BASE="$(pwd)/out/20251207_004210"
 export WF_MODEL_NAME="gemini-3-pro-preview"
 python steps/step6_classify.py
