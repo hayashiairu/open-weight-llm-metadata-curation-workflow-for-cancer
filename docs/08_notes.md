@@ -29,7 +29,7 @@
 
 ## Log locations
 - `out/<timestamp>/<model>/logs/`
-- `logs/` (if present)
+- `logs/`
 
 ## Navigation
 - [Previous](07_search_terms.md)

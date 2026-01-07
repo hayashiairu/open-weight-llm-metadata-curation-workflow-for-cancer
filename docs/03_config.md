@@ -81,7 +81,7 @@ step8:
 
 ### Assumptions
 - Set `llm.concurrency` to 2+ to enable project-level parallelism.
-- On a single Mac, speedups are not guaranteed; when only one model instance is loaded, requests can queue up. Start with a single model run.
+- Speedups are not guaranteed with parallelism; start with a single model run.
 - For true parallelism on LM Studio, load **multiple instances with different model IDs**.
 - In parallel mode, project ordering is non-deterministic and `vote_mode` ordering is not guaranteed.
 

@@ -29,7 +29,7 @@
 
 ## ログの場所
 - `out/<timestamp>/<model>/logs/`
-- `logs/`（存在する場合）
+- `logs/`
 
 ## ナビゲーション
 - [前へ](07_search_terms_ja.md)
