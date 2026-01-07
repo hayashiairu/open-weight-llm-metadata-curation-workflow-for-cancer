@@ -15,6 +15,7 @@
 ## Prerequisites
 - Retrieved data already exists under `out/<timestamp>/...`
 - Set `WF_OUT_BASE` / `WF_SHARED_BASE` / `WF_MODEL_NAME` as needed
+- **Replace timestamps like `20251207_004210` in the commands with your target output directory.**
 
 ## Step6: Re-run classification on existing data
 ```bash
@@ -33,7 +34,7 @@ python steps/step6_classify.py
 
 # Run classification with a closed model (Gemini; model name configured in config.yaml)
 export WF_OUT_BASE="$(pwd)/out/20251207_004210"
-export WF_MODEL_NAME="gemini-3-pro-preview"
+export WF_MODEL_NAME="gemini-2.5-pro"
 python steps/step6_classify.py
 
 # Generate Markdown with a different model
@@ -46,11 +47,6 @@ python steps/step8_generate_markdown_summary.py
 # Run classification with a different model ({timestamp} is the output directory timestamp)
 export WF_OUT_BASE="$(pwd)/out/{timestamp}"
 python steps/step6_classify.py
-
-# Generate Markdown with a different model ({effective_slug} is detected by Step6)
-export WF_OUT_BASE="$(pwd)/out/{timestamp}/{effective_slug}"
-export WF_MODEL_NAME="{effective_slug}"
-python steps/step8_generate_markdown_summary.py
 ```
 
 ## Step6: Re-run only failed projects
@@ -67,6 +63,11 @@ python steps/step6_classify.py --ids-file out/20251207_004210/gemini-2_5-flash/l
 ## Step7/8: Regenerate Markdown from existing model outputs
 ### Example 1: Closed model (gemini-2.5-pro)
 ```bash
+# (Template)
+# export WF_OUT_BASE="$(pwd)/out/{timestamp}/{effective_slug}"
+# export WF_SHARED_BASE="$(pwd)/out/{timestamp}/shared"
+# export WF_MODEL_NAME="{effective_slug}"
+
 # 1) Set output locations (model-specific directory + shared directory)
 export WF_OUT_BASE="$(pwd)/out/20251207_004210/gemini-2_5-pro"
 export WF_SHARED_BASE="$(pwd)/out/20251207_004210/shared"
@@ -132,36 +133,6 @@ python scripts/render_step6_prompts.py \
 Outputs:
 - `out/20251207_004210/shared/prompts/<ID>_prompt.txt` … fully rendered Step6 prompt
 - `out/20251207_004210/shared/prompts/json/<ID>_meta.json` … metadata
-
-## Regenerate Markdown with a different Step8 model only
-```bash
-# At repository root
-BASE="$(pwd)"
-
-# 1) Create a new output directory (e.g., for gpt-5.1)
-export WF_OUT_BASE="$BASE/out/20251207_004210/gpt-5_1"
-mkdir -p "$WF_OUT_BASE/json"
-
-# 2) Copy existing classification results (e.g., gemini-2.5-pro)
-rsync -a "$BASE/out/20251207_004210/gemini-2_5-pro/json/" "$WF_OUT_BASE/json/"
-
-# 3) Reuse shared YAML outputs
-export WF_SHARED_BASE="$BASE/out/20251207_004210/shared"
-
-# 4) Set the Step8 model
-export WF_MODEL_NAME="gpt-5.1-2025-11-13"
-
-# 5) Step7: extract IDs & copy YAML into the new output
-python steps/step7_extract_category_ids.py
-
-# 6) Step8: generate Markdown with the specified model
-python steps/step8_generate_markdown_summary.py
-
-# (Reference) Step9/10 do not require model name. Switch WF_OUT_BASE and run.
-# export WF_OUT_BASE="$BASE/out/20251207_004210/gpt-5_1"
-# python steps/step9_convert_step8_md_to_tsv.py
-# python steps/step10_map_sample_to_runs.py
-```
 
 ## Navigation
 - [Previous](04_workflow.md)

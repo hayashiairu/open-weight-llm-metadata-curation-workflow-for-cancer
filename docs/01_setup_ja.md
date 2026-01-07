@@ -10,12 +10,43 @@
 # 01_setup_ja.md
 
 ## 目的
-- 実行環境の準備手順を示す（再現性重視）。
+- 実行環境の最小限必要な準備手順を示す。
+
+## クイックスタート
+1) 検索式の設定（config.yaml）
+例: Arabidopsis thaliana / ABA
+```yaml
+search:
+  keywords:
+    Organism: "Arabidopsis thaliana"
+    Category1: "ABA, abscisic acid"
+```
+- `search.keywords` を設定すると、スクリプト実行時に検索式が自動生成されます。
+- 別の種やキーワードにも対応可能です（例: Organism を "Oryza sativa"、Category1 を "drought" に変更）。
+```yaml
+search:
+  keywords:
+    Organism: "Oryza sativa"
+    Category1: "drought"
+```
+
+2) LM Studio でモデルをダウンロードし、ローカルでロードして実行できる状態にする（詳細は `docs/02_lm_studio_ja.md` を参照）
+
+3) 環境構築（uv 推奨）
+```bash
+uv sync
+source .venv/bin/activate
+```
+
+4) 実行
+```bash
+python run_all.py
+```
 
 ## 前提
 - Python 3.13
 - `uv` を使用（依存関係は `uv.lock` を優先）
-- LM Studio を利用して open-weight model をダウンロードする（ファイルサイズが大きい）
+- LM Studio を利用して open-weight model をダウンロードし、モデルをロードして実行できる状態にする（ファイルサイズが大きい）
 - 実行に必要なマシンスペック（CPU/GPU、RAM、ディスク容量）を満たすことを事前に確認する
 
 ## 依存関係の再現方針

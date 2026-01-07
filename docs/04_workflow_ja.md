@@ -38,6 +38,17 @@ python run_all.py
 - `out/<timestamp>/shared/`：共有前処理結果
 - `out/<timestamp>/<model>/`：モデル別出力
 
+例（`out/20251207_004210` のディレクトリ構成）:
+```
+out/20251207_004210/
+├── openai_gpt-oss-20b/
+├── openai_gpt-oss-120b/
+├── qwen3-30b-a3b-instruct-2507/
+├── qwen3-30b-a3b-thinking-2507/
+├── ...
+└── shared/
+```
+
 ## ナビゲーション
 - [前へ](03_config_ja.md)
 - [次へ](05_run_step6_8_ja.md)

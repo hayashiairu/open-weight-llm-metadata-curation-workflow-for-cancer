@@ -38,6 +38,17 @@ python run_all.py
 - `out/<timestamp>/shared/`: shared preprocessing outputs
 - `out/<timestamp>/<model>/`: per-model outputs
 
+Example directory layout (`out/20251207_004210`):
+```
+out/20251207_004210/
+├── openai_gpt-oss-20b/
+├── openai_gpt-oss-120b/
+├── qwen3-30b-a3b-instruct-2507/
+├── qwen3-30b-a3b-thinking-2507/
+├── ...
+└── shared/
+```
+
 ## Navigation
 - [Previous](03_config.md)
 - [Next](05_run_step6_8.md)

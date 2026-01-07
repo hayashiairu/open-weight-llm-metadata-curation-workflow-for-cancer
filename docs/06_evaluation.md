@@ -10,7 +10,7 @@
 # 06_evaluation.md
 
 ## Purpose
-- Summarize how to run evaluation/visualization scripts and required inputs.
+- Summarize how to run evaluation/visualization scripts for Step6 classification outputs and the required inputs.
 
 ## Required input files
 ### Required
@@ -33,7 +33,7 @@ python scripts/run_eval_pipeline.py \
   --category aba
 ```
 
-> Note: IDs present in the ground-truth reference file but missing in the aggregated LLM output TSV (e.g., Step6 failures) are counted as misclassifications by default. To exclude them, use `scripts/eval_llm_outputs.py --ignore-missing`.
+> Note: IDs present in the ground-truth reference file but missing in the aggregated LLM output TSV (e.g., Step6 failures) are counted as misclassifications by default.
 > If the search keyword changes, update the `aba` parts in commands, filenames, and columns to match the target keyword.
 
 ## Run individually (commands from README)
@@ -87,6 +87,7 @@ python scripts/analyze_treatment_scores.py \
 - `evaluation/output/figs/` (bar/scatter plots)
 - `evaluation/output/reasoning_runtime/` (reasoning time summary)
 - `evaluation/output/analysis_treatment_score/aba/` (score analysis and distributions)
+- Example outputs are available under `evaluation/output/`.
 
 ## Navigation
 - [Previous](05_run_step6_8.md)

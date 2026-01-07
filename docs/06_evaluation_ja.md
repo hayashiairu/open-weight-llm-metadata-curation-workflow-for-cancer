@@ -10,7 +10,7 @@
 # 06_evaluation_ja.md
 
 ## 目的
-- 評価・可視化スクリプトの実行方法と必要入力を整理する。
+- Step6の分類出力結果を評価・可視化するためのスクリプトの実行方法と必要入力を整理する。
 
 ## 必要な入力ファイル
 ### 必須
@@ -33,7 +33,7 @@ python scripts/run_eval_pipeline.py \
   --category aba
 ```
 
-> Note: 正解ラベルの参照ファイルには存在し、LLM出力集計TSVファイルには存在しないID（Step6失敗など）はデフォルトで「誤判定」として評価に含まれるように、設定しています。除外したい場合は `scripts/eval_llm_outputs.py --ignore-missing` を指定してください。
+> Note: 正解ラベルの参照ファイルには存在し、LLM出力集計TSVファイルには存在しないID（Step6失敗など）はデフォルトで「誤判定」として評価に含まれるように、設定しています。
 > 検索時のキーワードが変わる場合は、コマンドやファイル名、カラムの `aba` の部分を対象の検索名に合わせて変更する必要があります。
 
 ## 個別実行（README記載コマンド）
@@ -87,6 +87,7 @@ python scripts/analyze_treatment_scores.py \
 - `evaluation/output/figs/`（バー・散布図）
 - `evaluation/output/reasoning_runtime/`（推論時間の集計結果）
 - `evaluation/output/analysis_treatment_score/aba/`（スコア分析・分布図）
+- 出力結果の例は `evaluation/output/` にあります。
 
 ## ナビゲーション
 - [前へ](05_run_step6_8_ja.md)

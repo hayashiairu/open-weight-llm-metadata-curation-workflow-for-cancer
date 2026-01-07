@@ -218,6 +218,9 @@ def main():
         raise SystemExit("No LLM model configuration available.")
 
     model_name = model_entry.get('name')
+    model_provider = (model_entry.get('provider') or 'local').strip().lower()
+    # Ensure per-model provider is honored even if LLM_PROVIDER is set in .env
+    os.environ['LLM_PROVIDER'] = model_provider
     model_slug = model_entry.get('slug') or slugify_model_name(model_name)
     parallel_env_concurrency = os.environ.get('WF_STEP6_CONCURRENCY') or os.environ.get('LLM_CONCURRENCY')
     parallel_env_models = os.environ.get('WF_STEP6_PARALLEL_MODELS') or os.environ.get('LLM_PARALLEL_MODELS')
@@ -225,12 +228,15 @@ def main():
     concurrency_spec = parallel_env_concurrency if parallel_env_concurrency is not None else llm_cfg.get('concurrency')
     models_spec = parallel_env_models if parallel_env_models is not None else llm_cfg.get('parallel_models')
     max_spec = parallel_env_max if parallel_env_max is not None else llm_cfg.get('concurrency_max')
-    parallel_models, models_source = resolve_parallel_models(
-        models_spec,
-        model_name,
-        base_url=model_entry.get('base_url'),
-        prefer_lms=True,
-    )
+    if model_provider != 'local' and is_auto(models_spec):
+        parallel_models, models_source = [model_name], "default"
+    else:
+        parallel_models, models_source = resolve_parallel_models(
+            models_spec,
+            model_name,
+            base_url=model_entry.get('base_url'),
+            prefer_lms=(model_provider == 'local'),
+        )
     parallel_concurrency = resolve_concurrency(concurrency_spec, len(parallel_models), max_spec=max_spec)
     parallel_worker_count = min(parallel_concurrency, len(parallel_models))
     parallel_enabled = parallel_worker_count > 1

@@ -9,7 +9,7 @@
 
 # open-weight-llm-metadata-curation-workflow
 
-公共データベース（GEO, Bioproject）のRNA-seq実験に関するメタデータの取得と、Open-weight LLM を用いたキュレーションを支援するワークフローです（一部のクローズドモデルもAPI-keyがあれば利用可能なように設計）。
+公共データベース（GEO, Bioproject）のRNA-seq実験に関するメタデータの取得と、Open-weight LLM を用いたキュレーションを支援するワークフローです（一部のクローズドモデルもAPI-keyがあれば利用可能なように設計、ただしクローズドモデルは処理するごとに従量課金）。
 
 ## Workflow overview
 設定したキーワードから検索式をワークフロー実行時に自動で作成し、データベースからメタデータを取得します。
@@ -21,6 +21,7 @@
 ```bash
 uv sync
 source .venv/bin/activate
+# 以下のスクリプト実行前に、事前にLM Studio でローカルLLMをダウンロードしてロードしておく
 python run_all.py
 ```
 

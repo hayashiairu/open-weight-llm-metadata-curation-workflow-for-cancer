@@ -95,8 +95,15 @@ class LLMClient:
         organization = _expand_env_like(organization)
         project = _expand_env_like(project)
 
-        env_provider = os.environ.get("LLM_PROVIDER")
-        self.provider = (env_provider or provider or "local").strip().lower() or "local"
+        env_provider = (os.environ.get("LLM_PROVIDER") or "").strip().lower()
+        provider_value = (provider or "").strip().lower()
+        # Honor explicit non-local providers (openai/gemini) even if LLM_PROVIDER is set.
+        if provider_value in ("openai", "gemini"):
+            self.provider = provider_value
+        elif env_provider:
+            self.provider = env_provider
+        else:
+            self.provider = provider_value or "local"
 
         self.model = model or os.environ.get("LLM_MODEL") or os.environ.get("LMSTUDIO_MODEL") or "local-model"
         if self.provider == "local":

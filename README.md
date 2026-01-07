@@ -9,7 +9,7 @@
 
 # open-weight-llm-metadata-curation-workflow
 
-This workflow retrieves RNA-seq metadata from public databases (GEO, BioProject) and supports curation using open-weight LLMs (some closed models can also be used if you have API keys).
+This workflow retrieves RNA-seq metadata from public databases (GEO, BioProject) and supports curation using open-weight LLMs (some closed models can also be used if you have API keys, but closed models are billed per use).
 
 ## Workflow overview
 Search terms are generated automatically from configured keywords, and metadata is retrieved from public databases.
@@ -21,6 +21,7 @@ The retrieved information is classified by LLMs and summarized into Markdown out
 ```bash
 uv sync
 source .venv/bin/activate
+# Before running the scripts below, download and load a local LLM in LM Studio
 python run_all.py
 ```
 

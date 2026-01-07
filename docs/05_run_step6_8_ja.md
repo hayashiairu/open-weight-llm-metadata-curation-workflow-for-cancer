@@ -15,6 +15,7 @@
 ## 前提
 - 既に `out/<timestamp>/...` に取得済みデータがあること
 - `WF_OUT_BASE` / `WF_SHARED_BASE` / `WF_MODEL_NAME` を必要に応じて指定
+- **実行コマンド中の `20251207_004210` などのタイムスタンプは、対象の出力ディレクトリに合わせて必ず置き換えてください。**
 
 ## Step6: 既存データで分類を再実行
 ```bash
@@ -33,7 +34,7 @@ python steps/step6_classify.py
 
 # モデルを変えて分類タスクの実行、クローズドモデル（Gemini, config.yamlにモデル名と設定を保存）
 export WF_OUT_BASE="$(pwd)/out/20251207_004210"
-export WF_MODEL_NAME="gemini-3-pro-preview"
+export WF_MODEL_NAME="gemini-2.5-pro"
 python steps/step6_classify.py
 
 # モデルを変えてマークダウン作成の実行
@@ -47,10 +48,6 @@ python steps/step8_generate_markdown_summary.py
 export WF_OUT_BASE="$(pwd)/out/{timestamp}"
 python steps/step6_classify.py
 
-# モデルを変えてマークダウン作成の実行（{effective_slug} は Step6 が検出した実モデル名スラグ）
-export WF_OUT_BASE="$(pwd)/out/{timestamp}/{effective_slug}"
-export WF_MODEL_NAME="{effective_slug}"
-python steps/step8_generate_markdown_summary.py
 ```
 
 ## Step6: 失敗したプロジェクトだけ再実行
@@ -67,6 +64,11 @@ python steps/step6_classify.py --ids-file out/20251207_004210/gemini-2_5-flash/l
 ## Step7/8: モデル出力から Markdown を再生成
 ### 例1: クローズドモデル（gemini-2.5-pro）で再生成
 ```bash
+# （テンプレート例）
+# export WF_OUT_BASE="$(pwd)/out/{timestamp}/{effective_slug}"
+# export WF_SHARED_BASE="$(pwd)/out/{timestamp}/shared"
+# export WF_MODEL_NAME="{effective_slug}"
+
 # 1) 出力先を指定（対象モデルのディレクトリと共有ディレクトリ）
 export WF_OUT_BASE="$(pwd)/out/20251207_004210/gemini-2_5-pro"
 export WF_SHARED_BASE="$(pwd)/out/20251207_004210/shared"
@@ -132,36 +134,6 @@ python scripts/render_step6_prompts.py \
 出力先:
 - `out/20251207_004210/shared/prompts/<ID>_prompt.txt` … 完全展開済みのStep6プロンプト
 - `out/20251207_004210/shared/prompts/json/<ID>_meta.json` … 生成メタ情報
-
-## Step8 だけ別モデルで Markdown を再生成する
-```bash
-# リポジトリ直下で
-BASE="$(pwd)"
-
-# 1) 新しい出力先を用意（例: gpt-5.1 用）
-export WF_OUT_BASE="$BASE/out/20251207_004210/gpt-5_1"
-mkdir -p "$WF_OUT_BASE/json"
-
-# 2) 既存の分類結果（例: gemini-2.5-pro）をコピー
-rsync -a "$BASE/out/20251207_004210/gemini-2_5-pro/json/" "$WF_OUT_BASE/json/"
-
-# 3) 共有YAMLは共通の shared を参照
-export WF_SHARED_BASE="$BASE/out/20251207_004210/shared"
-
-# 4) Step8 で使うモデルを指定
-export WF_MODEL_NAME="gpt-5.1-2025-11-13"
-
-# 5) Step7: ID 抽出 & YAML コピーを新しい出力先に生成
-python steps/step7_extract_category_ids.py
-
-# 6) Step8: 指定モデルで Markdown 生成
-python steps/step8_generate_markdown_summary.py
-
-# （参考）Step9/10 はモデル名不要。WF_OUT_BASE を切り替えて実行すればOK
-# export WF_OUT_BASE="$BASE/out/20251207_004210/gpt-5_1"
-# python steps/step9_convert_step8_md_to_tsv.py
-# python steps/step10_map_sample_to_runs.py
-```
 
 ## ナビゲーション
 - [前へ](04_workflow_ja.md)

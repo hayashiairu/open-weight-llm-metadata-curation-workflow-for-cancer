@@ -120,15 +120,21 @@ def main():
         print(format_preview(bioproject_term, gse_term))
         print(f"[INFO] Models scheduled for Step6/Step8:")
         for entry in step6_models:
-            r_cfg = entry.get('reasoning') or {}
-            efforts = _normalize_reasoning_efforts(r_cfg.get('effort'))
-            print(f"  - Step6: {entry.get('name')} (slug={entry.get('slug')}, efforts={', '.join(efforts)})")
+            if _is_local(entry):
+                r_cfg = entry.get('reasoning') or {}
+                efforts = _normalize_reasoning_efforts(r_cfg.get('effort'))
+                print(f"  - Step6: {entry.get('name')} (slug={entry.get('slug')}, efforts={', '.join(efforts)})")
+            else:
+                print(f"  - Step6: {entry.get('name')} (slug={entry.get('slug')})")
         for entry in step8_models:
             if entry in step6_models:
                 continue
-            r_cfg = entry.get('reasoning') or {}
-            efforts = _normalize_reasoning_efforts(r_cfg.get('effort'))
-            print(f"  - Step8: {entry.get('name')} (slug={entry.get('slug')}, efforts={', '.join(efforts)})")
+            if _is_local(entry):
+                r_cfg = entry.get('reasoning') or {}
+                efforts = _normalize_reasoning_efforts(r_cfg.get('effort'))
+                print(f"  - Step8: {entry.get('name')} (slug={entry.get('slug')}, efforts={', '.join(efforts)})")
+            else:
+                print(f"  - Step8: {entry.get('name')} (slug={entry.get('slug')})")
         return
 
     # Non-local confirmation (only when actual execution)

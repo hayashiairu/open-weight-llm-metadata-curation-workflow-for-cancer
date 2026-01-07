@@ -10,12 +10,43 @@
 # 01_setup.md
 
 ## Purpose
-- Provide setup steps for the execution environment (reproducibility-focused).
+- Provide the minimal required setup steps for the execution environment.
+
+## Quick start
+1) Configure search terms (`config.yaml`)
+Example: Arabidopsis thaliana / ABA
+```yaml
+search:
+  keywords:
+    Organism: "Arabidopsis thaliana"
+    Category1: "ABA, abscisic acid"
+```
+- When you set `search.keywords`, query strings are generated automatically when you run the scripts.
+- You can also target other species or keywords (e.g., Organism → "Oryza sativa", Category1 → "drought").
+```yaml
+search:
+  keywords:
+    Organism: "Oryza sativa"
+    Category1: "drought"
+```
+
+2) Download models in LM Studio and load them locally (see `docs/02_lm_studio.md`)
+
+3) Environment setup (recommended: uv)
+```bash
+uv sync
+source .venv/bin/activate
+```
+
+4) Run
+```bash
+python run_all.py
+```
 
 ## Prerequisites
 - Python 3.13
 - Use `uv` (dependencies are pinned via `uv.lock`)
-- Download open-weight models via LM Studio (large file size)
+- Download open-weight models via LM Studio and load them locally (large file size)
 - Ensure the machine meets the required specs (CPU/GPU, RAM, storage) before running
 
 ## Dependency reproducibility policy
