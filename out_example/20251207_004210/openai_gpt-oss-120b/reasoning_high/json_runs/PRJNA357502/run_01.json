@@ -1,0 +1,13 @@
+{
+  "Accession": "PRJNA357502",
+  "is_rnaseq": 1,
+  "species_flags": {
+    "arabidopsis_thaliana": 1
+  },
+  "treatment_flags": {
+    "aba": 1
+  },
+  "treatment_scores": {
+    "aba": 0.75
+  }
+}

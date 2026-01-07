@@ -1,0 +1,50 @@
+{
+  "Accession": "PRJNA605012",
+  "is_rnaseq": 1,
+  "species_flags": {
+    "arabidopsis_thaliana": 1
+  },
+  "treatment_flags": {
+    "aba": 1
+  },
+  "treatment_scores": {
+    "aba": 0.95
+  },
+  "is_arabidopsis_thaliana_rnaseq": 1,
+  "is_aba_treatment": 1,
+  "meta": {
+    "vote_summary": {
+      "requested_runs": 1,
+      "counted_runs": 1,
+      "flags": {
+        "is_rnaseq": {
+          "counts": {
+            "0": 0,
+            "1": 1
+          },
+          "value": 1
+        },
+        "species.arabidopsis_thaliana": {
+          "counts": {
+            "0": 0,
+            "1": 1
+          },
+          "value": 1
+        },
+        "treatment.aba": {
+          "counts": {
+            "0": 0,
+            "1": 1
+          },
+          "value": 1
+        },
+        "treatment_score.aba": {
+          "counts": {
+            "0.95": 1
+          },
+          "value": 0.95
+        }
+      }
+    }
+  }
+}
