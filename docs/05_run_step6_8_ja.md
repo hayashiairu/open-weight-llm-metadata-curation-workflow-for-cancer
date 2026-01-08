@@ -43,13 +43,6 @@ export WF_MODEL_NAME="qwen3-30b-a3b-instruct-2507"
 python steps/step8_generate_markdown_summary.py
 ```
 
-```bash
-# モデルを変えて分類タスクの実行（{timestamp} は出力ディレクトリのタイムスタンプ）
-export WF_OUT_BASE="$(pwd)/out/{timestamp}"
-python steps/step6_classify.py
-
-```
-
 ## Step6: 失敗したプロジェクトだけ再実行
 ```bash
 ### GPT

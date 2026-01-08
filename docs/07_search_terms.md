@@ -22,6 +22,22 @@
 - `gse_term.txt`:
   - `("Expression profiling by high throughput sequencing"[Filter]) AND ("Arabidopsis thaliana"[porgn]) AND ("ABA"[All Fields] OR "abscisic acid"[All Fields])`
 
+## Preview generated queries
+Use `--preview-queries` to inspect the search queries generated at runtime.
+
+```bash
+python run_all.py --preview-queries
+
+[BioProject term]
+("Arabidopsis thaliana"[Organism]) AND ("transcriptome gene expression"[Filter] AND "material transcriptome"[Filter] AND "method sequencing"[Filter]) AND ("ABA"[All Fields] OR "abscisic acid"[All Fields])
+
+[GSE term]
+("Expression profiling by high throughput sequencing"[Filter]) AND ("Arabidopsis thaliana"[porgn]) AND ("ABA"[All Fields] OR "abscisic acid"[All Fields])
+```
+
+Note:
+- Output depends on `config.yaml` → `search.keywords`.
+
 ## Notes
 - Query strings are generated automatically by `scripts/generate_search_terms.py`.
 - You can switch topics by editing `config.yaml` > `search.keywords`.
