@@ -19,6 +19,10 @@
 - 依存関係は `uv.lock` を優先し、`requirements.txt` は代替手段として提供します。
 
 ```bash
+# macOS (Homebrew) の場合:
+brew install uv
+uv --version
+
 uv sync
 source .venv/bin/activate
 # 以下のスクリプト実行前に、事前にLM Studio でローカルLLMをダウンロードしてロードしておく

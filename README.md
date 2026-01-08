@@ -19,6 +19,10 @@ The retrieved information is classified by LLMs and summarized into Markdown out
 - Dependencies are reproduced primarily with `uv.lock`, with `requirements.txt` provided as an alternative.
 
 ```bash
+# macOS (Homebrew):
+brew install uv
+uv --version
+
 uv sync
 source .venv/bin/activate
 # Before running the scripts below, download and load a local LLM in LM Studio
