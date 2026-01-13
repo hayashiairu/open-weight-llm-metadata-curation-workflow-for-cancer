@@ -44,6 +44,17 @@ step8:
 ## 先に要点
 - 基本的に変更するのは **検索式（`search.keywords`）** だけでOK。
 - それ以外は **デフォルトのままでも実行可能**。
+- 注意: `WF_MODEL_NAME` は `config.yaml` の `llm.models` にある `name` を指定してください（例: `gpt-5.1-2025-11-13` / `gemini-2.5-pro`）。未定義の名前は local 扱いになり、LM Studio のエラー原因になります。
+
+例（config.yaml の一部）:
+```yaml
+llm:
+  models:
+    - name: gpt-5.1-2025-11-13
+      provider: openai
+    - name: gemini-2.5-pro
+      provider: gemini
+```
 
 ## 目的
 - `config.yaml` の主要設定と影響範囲をまとめる。

@@ -18,27 +18,37 @@
 ```yaml
 search:
   keywords:
-    Organism: "Arabidopsis thaliana"
-    Category1: "ABA, abscisic acid"
+    Organism: Arabidopsis thaliana
+    Category1: ABA, abscisic acid
 ```
 - `search.keywords` を設定すると、スクリプト実行時に検索式が自動生成されます。
-- 別の種やキーワードにも対応可能です（例: Organism を "Oryza sativa"、Category1 を "drought" に変更）。
+- 別の種やキーワードにも対応可能です。
+
 ```yaml
+# 例1
 search:
   keywords:
-    Organism: "Oryza sativa"
-    Category1: "drought"
+    Organism: Oryza sativa
+    Category1: drought
 ```
 
-2) LM Studio でモデルをダウンロードし、ローカルでロードして実行できる状態にする（詳細は `docs/02_lm_studio_ja.md` を参照）
+```yaml
+# 例2
+search:
+  keywords:
+    Organism: Homo sapiens
+    Category1: hypoxia
+```
 
-3) 環境構築（uv 推奨）
+1) LM Studio でモデルをダウンロードし、ローカルでロードして実行できる状態にする（詳細は `docs/02_lm_studio_ja.md` を参照）
+
+2) 環境構築（uv 推奨）
 ```bash
 uv sync
 source .venv/bin/activate
 ```
 
-4) 実行
+1) 実行
 ```bash
 python run_all.py
 ```

@@ -44,7 +44,17 @@ step8:
 ## Key points first
 - In most cases, you only need to change **search terms (`search.keywords`)**.
 - Everything else can run with **defaults**.
-- If you want to switch models at runtime, use environment variables such as `WF_MODEL_NAME`.
+- Note: `WF_MODEL_NAME` must match a `name` under `llm.models` in `config.yaml` (e.g., `gpt-5.1-2025-11-13` / `gemini-2.5-pro`). Unknown names fall back to local and may trigger LM Studio errors.
+
+Example (config.yaml):
+```yaml
+llm:
+  models:
+    - name: gpt-5.1-2025-11-13
+      provider: openai
+    - name: gemini-2.5-pro
+      provider: gemini
+```
 
 ## Purpose
 - Summarize key settings in `config.yaml` and their impacts.

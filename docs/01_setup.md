@@ -18,16 +18,25 @@ Example: Arabidopsis thaliana / ABA
 ```yaml
 search:
   keywords:
-    Organism: "Arabidopsis thaliana"
-    Category1: "ABA, abscisic acid"
+    Organism: Arabidopsis thaliana
+    Category1: ABA, abscisic acid
 ```
 - When you set `search.keywords`, query strings are generated automatically when you run the scripts.
-- You can also target other species or keywords (e.g., Organism → "Oryza sativa", Category1 → "drought").
+- You can also target other species or keywords.
 ```yaml
+# Example 1
 search:
   keywords:
-    Organism: "Oryza sativa"
-    Category1: "drought"
+    Organism: Oryza sativa
+    Category1: drought
+```
+
+```yaml
+# Example 2
+search:
+  keywords:
+    Organism: Homo sapiens
+    Category1: hypoxia
 ```
 
 2) Download models in LM Studio and load them locally (see `docs/02_lm_studio.md`)

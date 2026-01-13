@@ -18,6 +18,18 @@
 - **実行コマンド中の `20251207_004210` などのタイムスタンプは、対象の出力ディレクトリに合わせて必ず置き換えてください。**
 
 ## Step6: 既存データで分類を再実行
+> 注意: `WF_MODEL_NAME` は `config.yaml` の `llm.models` にある `name` を指定してください（例: `gpt-5.1-2025-11-13` / `gemini-2.5-pro`）。未定義の名前は local 扱いになり、LM Studio のエラー原因になります。
+
+例（config.yaml の一部）:
+```yaml
+llm:
+  models:
+    - name: gpt-5.1-2025-11-13
+      provider: openai
+    - name: gemini-2.5-pro
+      provider: gemini
+```
+
 ```bash
 # モデルを変えて分類タスクの実行（ローカルモデル, LM Studioで準備して実行）
 export WF_OUT_BASE="$(pwd)/out/20251207_004210"

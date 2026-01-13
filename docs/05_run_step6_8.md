@@ -18,6 +18,18 @@
 - **Replace timestamps like `20251207_004210` in the commands with your target output directory.**
 
 ## Step6: Re-run classification on existing data
+> Note: `WF_MODEL_NAME` must match a `name` under `llm.models` in `config.yaml` (e.g., `gpt-5.1-2025-11-13` / `gemini-2.5-pro`). Unknown names fall back to local and may trigger LM Studio errors.
+
+Example (config.yaml):
+```yaml
+llm:
+  models:
+    - name: gpt-5.1-2025-11-13
+      provider: openai
+    - name: gemini-2.5-pro
+      provider: gemini
+```
+
 ```bash
 # Run classification with a different model (local model via LM Studio)
 export WF_OUT_BASE="$(pwd)/out/20251207_004210"
