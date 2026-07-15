@@ -42,6 +42,107 @@ def join_instrument(platform_values, model_values):
 LANE_RE = re.compile(r"\bL00([1-9])\b", re.IGNORECASE)
 
 
+# Human clinical/sample attributes that should be preserved for LLM curation.
+# Source prefixes such as "ena." and "sra." are removed only for matching;
+# the original column name is retained in the output for traceability.
+CLINICAL_ATTRIBUTE_NAMES = {
+    # Patient/donor pairing
+    "patient",
+    "patient_id",
+    "patientid",
+    "donor",
+    "donor_id",
+    "donorid",
+    "subject",
+    "subject_id",
+    "subjectid",
+    "host_subject_id",
+    "participant",
+    "participant_id",
+    "participantid",
+    "individual",
+    "individual_id",
+    "individualid",
+    "case_id",
+
+    # Primary material/source
+    "source_name",
+    "specimen",
+    "specimen_type",
+    "tissue",
+    "tissue_type",
+    "cell_type",
+    "sample_type",
+    "cell_line",
+    "primary_site",
+
+    # Disease and tumor/normal status
+    "disease",
+    "disease_status",
+    "host_disease",
+    "host_status",
+    "phenotype",
+    "health_state",
+    "tumor_normal",
+    "tumour_normal",
+    "tumor_normal_status",
+    "tumour_normal_status",
+    "histological_type",
+
+    # Clinical treatment history
+    "treatment",
+    "treatment_protocol",
+    "prior_treatment",
+    "pretreatment",
+    "therapy",
+    "therapy_status",
+    "chemotherapy",
+    "radiotherapy",
+}
+
+
+def normalize_attribute_name(column_name: str) -> str:
+    """Normalize a source column name only for allow-list matching."""
+    name = str(column_name or "").strip().lower()
+
+    if name.startswith("ena.") or name.startswith("sra."):
+        name = name.split(".", 1)[1]
+
+    name = re.sub(r"[^a-z0-9]+", "_", name)
+    return name.strip("_")
+
+
+def collect_clinical_attributes(group_rows: list) -> OrderedDict:
+    """Collect relevant clinical values without inferring or merging identities."""
+    attributes = OrderedDict()
+
+    column_names = sorted({
+        column
+        for row in group_rows
+        for column in row.keys()
+        if column
+    })
+
+    for original_column in column_names:
+        normalized = normalize_attribute_name(original_column)
+        if normalized not in CLINICAL_ATTRIBUTE_NAMES:
+            continue
+
+        values = []
+        for row in group_rows:
+            raw_value = row.get(original_column, "")
+            value = sanitize_text(str(raw_value or "")).strip()
+            if value and value not in values:
+                values.append(value)
+
+        if values:
+            # Retain conflicting/variable values instead of guessing that
+            # different identifiers or descriptions refer to the same entity.
+            attributes[original_column] = "; ".join(values)
+
+    return attributes
+
+
 def detect_lanes(texts):
     lanes = set()
     for t in texts:
@@ -121,6 +222,13 @@ def emit_yaml(project: dict, samples: list) -> str:
             v = s.get(sk)
             if v:
                 lines.append(f"    {sk}: {escape_yaml_scalar(v)}")
+        clinical_attributes = s.get("clinical_attributes", {})
+        if clinical_attributes:
+            lines.append("    clinical_attributes:")
+            for attribute_name, attribute_value in clinical_attributes.items():
+                yaml_key = escape_yaml_scalar(attribute_name)
+                yaml_value = escape_yaml_scalar(attribute_value)
+                lines.append(f"      {yaml_key}: {yaml_value}")
         # extra map (block style)
         extra = s.get("extra", {})
         if any(extra.get(k) for k in ("dev_stage", "cultivar", "ecotype")):
@@ -212,6 +320,7 @@ def make_sample_entry(key: str, group_rows: list) -> dict:
         "cultivar": pick_first_nonempty([safe_get(r, "ena.cultivar") for r in group_rows]),
         "ecotype": pick_first_nonempty([safe_get(r, "ena.ecotype") for r in group_rows]),
     }
+    clinical_attributes = collect_clinical_attributes(group_rows)
 
     sample = OrderedDict()
     sample["key"] = key
@@ -231,6 +340,8 @@ def make_sample_entry(key: str, group_rows: list) -> dict:
         sample["lib_name"] = lib_name
     if runs_summary:
         sample["runs_summary"] = runs_summary
+    if clinical_attributes:
+        sample["clinical_attributes"] = clinical_attributes
     sample["extra"] = extra
     # tags detection removed
     return sample
@@ -304,5 +415,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-
 

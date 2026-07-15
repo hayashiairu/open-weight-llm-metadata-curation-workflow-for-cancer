@@ -44,8 +44,9 @@ def create_prompt_from_yaml(
     If caps is None, fall back to env-based defaults for a conservative cap.
     If return_meta=True, return (prompt, meta_dict).
     """
-    # defaults from env for conservative cap
-    env_max_samples = int(os.environ.get("LLM_MAX_SAMPLES", "80") or 80)
+    # Include all samples by default. Set LLM_MAX_SAMPLES to a positive integer
+    # when an explicit cap is needed for a model with a smaller context window.
+    env_max_samples = int(os.environ.get("LLM_MAX_SAMPLES", "0") or 0)
     env_field_chars = int(os.environ.get("LLM_MAX_FIELD_CHARS", "300") or 300)
     env_desc_chars = int(os.environ.get("LLM_MAX_DESCRIPTION_CHARS", "800") or 800)
 
@@ -91,18 +92,29 @@ def create_prompt_from_yaml(
     truncated_note = ""
     if max_samples > 0 and len(samples or []) > max_samples:
         truncated_note = f"(truncated to first {max_samples} of {len(samples)})"
-    for i,s in enumerate(sel_samples,1):
-        parts = [f"{i}. key={s.get('key','')}"]
-        for k in ["species","strategy","title","alias","desc","runs_summary"]:
+    for i, s in enumerate(sel_samples, 1):
+        parts = [f"{i}. key={s.get('key', '')}"]
+        for k in ["species", "strategy", "title", "alias", "desc", "runs_summary"]:
             v = s.get(k)
-            if v: parts.append(f"{k}={trunc_samp(v)}")
+            if v:
+                parts.append(f"{k}={trunc_samp(v)}")
+        clinical_attributes = s.get("clinical_attributes") or {}
+        if isinstance(clinical_attributes, dict):
+            for attribute_name, attribute_value in clinical_attributes.items():
+                if attribute_value not in (None, ""):
+                    parts.append(
+                        "clinical."
+                        f"{trunc_samp(str(attribute_name))}="
+                        f"{trunc_samp(str(attribute_value))}"
+                    )
         tags = s.get("tags") or []
         if tags:
             parts.append("tags=[" + ", ".join(trunc_samp(str(t)) for t in tags) + "]")
         ex = s.get("extra") or {}
-        for ek in ("dev_stage","cultivar","ecotype"):
+        for ek in ("dev_stage", "cultivar", "ecotype"):
             ev = ex.get(ek)
-            if ev: parts.append(f"{ek}={trunc_samp(ev)}")
+            if ev:
+                parts.append(f"{ek}={trunc_samp(ev)}")
         detail_lines.append(" ".join(parts))
 
     final_name = name or (project.get("study_title") or pid or "")

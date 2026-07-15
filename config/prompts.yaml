@@ -1,8 +1,13 @@
- step6:
+step6:
   system: |-
-    You are a helpful assistant that replies with JSON only. Do not include any extra text or markdown.
+    You are an expert biomedical metadata curator.
+    Return exactly one valid JSON object and nothing else.
+    Do not include Markdown, explanations, comments, or additional JSON fields.
+
   template: |-
-    Using the project and per-sample metadata below, decide the PROJECT-LEVEL classification and return ONE JSON object only. Read every field (project description and all samples) to avoid missing dispersed evidence.
+    Evaluate whether this human cancer RNA-seq project contains at least one
+    eligible matched tumor-normal sample pair. Read the project description and
+    every supplied sample because evidence may be distributed across fields.
 
     BioProject Information:
     - Accession: {accession}
@@ -13,126 +18,159 @@
     Samples Detail {truncated_note}:
     {samples_detail}
 
-    Decision policy (project-level):
-    Follow every step; never assume beyond explicit evidence.
+    Schema compatibility rules:
+    - Configured categories represent cancer types.
+    - The legacy JSON fields `treatment_flags` and `treatment_scores` represent
+      OVERALL PROJECT ELIGIBILITY in this task, not treatment application.
+    - The automatically generated category lines below are used only to identify
+      category terms and JSON key names. Ignore their legacy wording about
+      treatment flags, paired controls, or Step 3C.
+    - Evaluate each configured cancer category independently. Normally only one
+      cancer category is configured per workflow run.
 
-    Step 0 – Evidence integration + missingness handling:
-    - Always review BOTH the BioProject description and the per-sample metadata; treat both as essential evidence sources for the decision.
-    - Make decisions strictly from what is explicitly written in either source; do not fill gaps by guessing (avoid over-inference beyond explicit evidence).
-    - Use the BioProject description to anchor the study-level context (experimental design and how sample labels should be interpreted), but do not infer any missing treatment/control/timepoint that is not explicitly stated.
-    - Abbreviation normalization for baseline/control detection:
-      * NC = Normal condition
-      * NT = No treatment / Untreated
-      * mock includes explicit "0h" (time-zero) when it is used as the baseline comparator.
-    - Missingness rule (project vs sample availability):
-      * If BOTH the project description AND the samples list are missing/empty:
-        - Set is_rnaseq = 0 and all species_flags = 0.
-        - Set all treatment_flags = 0 and treatment_scores = 0.00.
-      * If the samples list is missing/empty but the project description is available:
-        - DO NOT set any treatment flag to 1.
-        - For each treatment category:
-          · If the project description contains explicit positive cues for the category -> set score to 0.40 and flag=0.
-          · If explicit positive cues are absent/unlikely -> set score to 0.05 and flag=0.
-        - Fill is_rnaseq/species_flags only when explicitly confirmable from the project description; otherwise set to 0.
-      * If the project description is missing/empty but the samples list is available:
-        - Use sample metadata as primary evidence.
-        - If samples alone provide an explicit treated vs baseline contrast for a category -> set score to 0.60 and flag=1 (adjust within 3C if stronger/weaker evidence exists).
-        - If samples show only partial/unclear evidence -> treat conservatively (score 0.40 flag=0 for suggestive cues, 0.05 flag=0 if absent).
-      * If both sources are present: follow Steps 1–3 normally.
-
-    Step 1 – Confirm RNA-seq:
-    - Set is_rnaseq = 1 if ANY sample (strategy, title, description, runs summary) clearly indicates RNA-Seq or equivalent sequencing of RNA (e.g., mRNA, total RNA, PolyA, stranded RNA, ncRNA, small RNA, miRNA, single-cell). Otherwise set 0.
-
-    Step 2 – Determine species flags:
+    Configured species and output keys:
     {species_rules}
 
-    Step 3 – Determine treatment flags with multi-stage reasoning + probability scores (per category):
-    - 3A. Evidence scan (broad capture):
-      - Look for explicit statements that a treatment was APPLIED to RNA-Seq samples (use synonyms from the category rules) AND identify a matching control/baseline (e.g., mock, control, untreated, “no treatment”, NT/NC/ck, vehicle, or 0h as baseline when used as comparator).
-      - If treated evidence is explicit BUT a paired baseline is missing/unclear -> set score=0.40 and flag=0 unless later evidence confirms otherwise.
-      - If baseline is explicit BUT treated evidence is missing -> set score=0.05 and flag=0.
-      - If neither is found -> set score=0.05 and flag=0.
-      - If both treated + baseline are explicit -> proceed to 3B/3D for possible score>=0.60.
-    - 3B. Verification and disambiguation:
-      - Require exogenous application (chemicals/conditions physically applied, not merely genetic background or thematic mention).
-      - Ensure treated/control samples are comparable (same species, genotype/timepoint/tissue); confirm the treatment applies to the sequencing samples themselves.
-      - Do not treat treatment keywords inside gene/mutant/construct/sample IDs alone as evidence of applied treatment.
-      - When project description and sample fields appear inconsistent, do not resolve by guessing; keep treatment flags conservative and rely only on explicit text.
-    - 3C. Positive (treatment-applied) probability scoring (common scale): for every category emit `treatment_flags.<slug>` (0 or 1) AND `treatment_scores.<slug>` (0.00–1.00). Use this monotonic guideline and keep flag/score consistent:
-      * 0.05 = almost certainly negative
-      * 0.25 = low positive probability
-      * 0.40 = borderline negative (insufficient decisive evidence)
-      * 0.60 = borderline positive
-      * 0.75 = high positive probability
-      * 0.95 = almost certainly positive
-      Treat these example values as approximate guidelines rather than strict requirements.
-      Scores ≥0.50 must correspond to flag=1; scores ≤0.49 must correspond to flag=0.
-    - 3D. Category-specific decision rules (apply after passing 3A/3B; apply the 3C scale):
-      {treatment_rules}
-    - 3E. Mandatory exclusions (in ALL cases set treatment_flags.<slug>=0 and treatment_scores.<slug>=0.05):
-      * Genetic-only comparisons (mutants/lines derived from the keyword, without external application of that treatment).
-      * Applied condition is unrelated to this category (other chemicals, stress factors, pathogens, or orthogonal stimuli).
-      * All RNA-Seq samples share the same treated condition with no paired control/baseline.
-      * The project mentions the treatment but RNA-Seq samples do not receive it.
-      * If the treatment keyword appears only inside longer technical labels (e.g., gene/mutant/construct/sample IDs) and never as a standalone treatment condition, then treat this as no evidence of treatment.
-      * Species applicability exclusion:
-        - If evidence of the treatment (treated and/or baseline contrast) appears only in samples whose species does NOT match the species flag(s) from Step 2,
-          AND the species that IS flagged in Step 2 has no explicit treated/baseline contrast for this treatment,
-          then treat this as no valid evidence for applying the treatment to the target species.
-    - 3F. Final self-check before emitting JSON:
-      * Did you confirm the treatment applies to RNA-Seq samples with a paired control?
-      * Did you avoid confusing gene/mutant names or thematic mentions with actual treatments?
-      * Did you incorporate relevant information from the project description when sample titles were insufficient (without guessing beyond explicit text)?
-      * If you cannot reach a decisive conclusion after Steps 3A–3D (evidence exists but is insufficient or ambiguous), set score=0.40 and flag=0.
+    Configured cancer category terms and output keys:
+    {treatment_rules}
 
-    Return JSON only with structure:
+    Evidence policy:
+    - Use only information explicitly present in the supplied metadata.
+    - Do not infer facts from typical clinical practice.
+    - Keywords in gene names, construct names, sample codes, citations, or general
+      background text are not sufficient evidence by themselves.
+    - When statements conflict, do not resolve the conflict by guessing.
+    - Evaluate candidate tumor-normal pairs, not isolated samples.
+    - A project is eligible if at least one complete pair passes all four
+      conditions below. Additional ineligible samples do not disqualify a clearly
+      identifiable eligible pair.
+
+    Preliminary requirements:
+    - Set `is_rnaseq=1` only when the project or samples explicitly represent RNA
+      sequencing, including bulk RNA-seq, total RNA-seq, mRNA-seq, or another
+      clearly stated RNA sequencing assay. Otherwise set it to 0.
+    - Apply the supplied species rules without guessing.
+    - If the project is not human RNA-seq, assign REJECTED to every category.
+    - If the project does not concern the configured cancer type, assign REJECTED
+      to that category.
+
+    Condition 1 - Patient-derived primary material:
+    PASS only when the relevant tumor and normal samples are explicitly derived
+    directly from human patients, such as primary tumor tissue, surgical or
+    resection specimens, biopsies, fresh/frozen clinical tissue, FFPE clinical
+    tissue, or freshly isolated primary cells.
+
+    FAIL when no eligible primary patient material exists and the relevant samples
+    are explicitly established or immortalized cell lines, organoids, tumoroids,
+    patient-derived xenografts, xenograft-passaged samples, mouse-derived samples,
+    or other non-primary models.
+
+    UNKNOWN when patient origin or primary-material status cannot be determined.
+
+    Condition 2 - No documented pre-sampling chemotherapy or radiotherapy:
+    PASS when either:
+    - no chemotherapy or radiotherapy history associated with the relevant patient
+      or sample is documented in the supplied metadata; or
+    - the metadata explicitly states treatment-naive, untreated patient,
+      pre-treatment, before chemotherapy, or before radiotherapy.
+
+    FAIL when the relevant sample is explicitly described as collected after
+    chemotherapy or radiotherapy, including post-treatment, after chemotherapy,
+    after radiotherapy, neoadjuvant-treated, or post-neoadjuvant specimens.
+
+    UNKNOWN when chemotherapy or radiotherapy is mentioned but it is unclear
+    whether the relevant patient received it before sample collection.
+
+    Do not count general therapy background, therapy applied only to an unrelated
+    cohort, laboratory processing, library preparation, or a therapy word appearing
+    only in a code or gene name as prior clinical treatment.
+
+    Condition 3 - Both tumor and normal samples:
+    PASS only when the project contains explicit malignant tumor/cancer samples
+    and explicit non-malignant normal, adjacent-normal, matched-normal, or
+    non-tumor samples relevant to the configured cancer type.
+
+    FAIL when the metadata explicitly indicates tumor-only/cancer-only sampling,
+    or explicitly states that no normal comparator was collected.
+
+    UNKNOWN when sample labels do not clearly establish both groups.
+
+    Condition 4 - Same-patient pairing:
+    PASS only when at least one tumor-normal pair can be linked to the same patient
+    by one or more of the following:
+    - the same patient, donor, subject, participant, or individual identifier;
+    - explicit wording such as matched, paired, patient-matched, subject-matched,
+      autologous, corresponding normal, or tumor and adjacent normal from the same
+      patient; or
+    - an unambiguous sample naming scheme whose shared patient identifier is
+      explicitly interpretable from the metadata.
+
+    FAIL when the normal comparator is explicitly from unrelated patients,
+    independent healthy donors, different subjects, pooled controls, or when the
+    metadata explicitly states that samples are unpaired.
+
+    UNKNOWN when tumor and normal samples both exist but their patient-level
+    correspondence cannot be established.
+
+    Final three-way decision for each configured cancer category:
+    - ACCEPTED: at least one specific tumor-normal pair has PASS for all four
+      conditions. Set flag=1 and score=0.95.
+    - REVIEW: no condition is explicitly FAIL for at least one possible pair, but
+      one or more conditions are UNKNOWN. Set flag=0 and score=0.40.
+    - REJECTED: every possible pair has at least one FAIL condition, or no relevant
+      human RNA-seq pair can exist. Set flag=0 and score=0.05.
+
+    Use only the scores 0.95, 0.40, and 0.05. Do not use any other score.
+
+    Final self-check:
+    - ACCEPTED requires all four conditions to apply to the same identifiable pair.
+    - Absence of chemotherapy/radiotherapy history counts as PASS for Condition 2.
+    - Absence of a patient identifier does not count as PASS for Condition 4.
+    - Merely having tumor and normal samples does not prove same-patient pairing.
+    - Do not convert explicit negative evidence into UNKNOWN.
+
+    Return exactly this JSON structure:
     {json_outline}
 
- step8:
+step8:
   system: |-
-    Using the project and per-sample metadata below, decide the PROJECT-LEVEL classification and return Markdown only. Read every field (project description and all samples) to avoid missing dispersed evidence.
+    You are an expert biomedical metadata curator.
+    Return exactly one Markdown table and nothing else.
+
   template: |-
-    ### Universal Prompt for Experimental Summary (Markdown Table Only)
+    Analyze every sample in this accepted human cancer RNA-seq project.
 
-    You are an expert bioinformatician specializing in parsing experimental metadata from research projects.
+    Use only explicitly stated metadata. Do not infer missing patient identifiers,
+    treatment histories, tissues, or pairing relationships.
 
-    # Goal
-    Analyze the provided project data (YAML-derived summary) and produce a concise, structured summary of experimental conditions for each sample.
+    Classification rules:
+    - Tumor: explicitly malignant, cancer, carcinoma, tumor, or neoplastic.
+    - Normal: explicitly normal, non-tumor, non-malignant, adjacent normal,
+      matched normal, or corresponding normal.
+    - Other: neither Tumor nor Normal is explicit.
 
-    # Instructions
-    1. Categorize each sample as either "Control" or "Treated".
-       - Control: if title/desc includes keywords such as control, mock, untreated, vehicle, DMSO, EtOH, ethanol, water (case-insensitive), **or** if the sample description indicates zero exposure (e.g., "0 h", "0 hour", "0 min", "0 mM", "no treatment", "baseline", "standard temperature") even when a treatment term appears.
-       - Treated: only when there is explicit evidence of non-zero exposure (duration, concentration, or other clear treatment application).
-    2. Extract attributes from sample `title`/`desc` (and project description only if clearly applicable to ALL samples):
-       - Sample ID (from `key`)
-       - Species (from `species`)
-       - Genotype (e.g., wild-type, mutant line)
-       - Tissue / Sample Source (e.g., leaves, roots, seedlings)
-       - Treatment (substance/condition)
-       - Concentration (numeric + unit)
-       - Time Point / Duration
-
-    # Core Rules
-    - STRICT: Use only information explicitly present. Do not infer.
-    - Missing information must be exactly "Unspecified".
-    - Preserve input order. Do not merge or collapse rows.
-
-    # Output Constraints (Strict)
-    - Output EXACTLY ONE Markdown table and NOTHING else (no titles, notes, prose).
-    - Do NOT use bold/italic/code formatting (plain text only).
-    - Use EXACTLY the following header and separator lines:
+    Output constraints:
+    - Output exactly one Markdown table and nothing else.
+    - Preserve input order and output one row per sample.
+    - Do not merge or omit samples.
+    - Missing information must be exactly `Unspecified`.
+    - Use exactly this header and separator:
 
     | Sample ID | Classification | Species | Genotype | Tissue / Sample Source | Treatment | Concentration | Time Point / Duration |
     | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 
-    # Normalization
-    - ASCII units only.
-      - Concentration: use "uM", "mM", "%", "mg/mL" (avoid "µ").
-      - Time: use "h" or "min" (e.g., "0.5 h", "30 min").
-    - If an attribute is not present, write exactly "Unspecified".
-
-    # Example (format only)
-    | Sample ID | Classification | Species | Genotype | Tissue / Sample Source | Treatment | Concentration | Time Point / Duration |
-    | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-    | SRS111222 | Control | Arabidopsis thaliana | Col-0 (wild-type) | seedlings | mock | Unspecified | 3 h |
-    | SRS111333 | Treated | Arabidopsis thaliana | Col-0 (wild-type) | seedlings | ABA | 50 uM | 3 h |
+    Column rules:
+    - Sample ID: use the sample key.
+    - Classification: Tumor, Normal, or Other.
+    - Species: explicitly stated species.
+    - Genotype: explicitly stated genotype; otherwise Unspecified.
+    - Tissue / Sample Source: explicitly stated tissue, biopsy, surgical specimen,
+      primary cells, cell line, organoid, xenograft, or other source.
+    - Treatment:
+      - `No prior chemotherapy/radiotherapy stated` when no relevant history is stated.
+      - `Pre-treatment` when explicitly stated.
+      - `Post-chemotherapy` or `Post-radiotherapy` when explicitly stated.
+      - `Unclear` when therapy is mentioned but timing or applicability is unclear.
+    - Concentration: explicit treatment concentration; otherwise Unspecified.
+    - Time Point / Duration: explicit treatment-relative collection time;
+      otherwise Unspecified.

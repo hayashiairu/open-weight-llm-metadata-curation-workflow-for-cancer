@@ -12,7 +12,9 @@ def _truncate(text: str, max_chars: int) -> str:
 
 
 def create_prompt_for_step10(base_prompt_text: str, project: Dict, samples: List[Dict], caps: Optional[Dict[str, int]] = None, system_prompt: Optional[str] = None) -> Tuple[str, Dict]:
-    env_max_samples = int(os.environ.get("LLM_MAX_SAMPLES", "80") or 80)
+    # Keep Step8 consistent with Step6: include all samples unless the caller
+    # explicitly sets a positive LLM_MAX_SAMPLES limit.
+    env_max_samples = int(os.environ.get("LLM_MAX_SAMPLES", "0") or 0)
     env_field_chars = int(os.environ.get("LLM_MAX_FIELD_CHARS", "300") or 300)
     env_desc_chars = int(os.environ.get("LLM_MAX_DESCRIPTION_CHARS", "800") or 800)
 

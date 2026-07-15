@@ -105,15 +105,19 @@ def main():
         target_dir = os.path.join(out_base, slug)
         os.makedirs(target_dir, exist_ok=True)
         ids_path = os.path.join(target_dir, f'{slug}_ids.txt')
+        accepted_ids_path = os.path.join(target_dir, f'{slug}_accepted_ids.txt')
+        review_ids_path = os.path.join(target_dir, f'{slug}_review_ids.txt')
+        rejected_ids_path = os.path.join(target_dir, f'{slug}_rejected_ids.txt')
 
-        selected: List[str] = []
+        accepted: List[str] = []
+        review: List[str] = []
+        rejected: List[str] = []
         for proj_id, payload in payloads.items():
             try:
                 is_rnaseq = int(payload.get('is_rnaseq', 0))
             except Exception:
                 is_rnaseq = 0
-            if is_rnaseq != 1:
-                continue
+
             treatment_flags = payload.get('treatment_flags') or {}
             if not isinstance(treatment_flags, dict) or slug not in treatment_flags:
                 legacy_key = legacy_map.get(slug)
@@ -126,15 +130,44 @@ def main():
                 val = int(treatment_flags.get(slug, 0))
             except Exception:
                 val = 0
-            if val == 1:
-                selected.append(proj_id)
 
-        with open(ids_path, 'w', encoding='utf-8') as wf:
-            for pid in selected:
-                wf.write(pid + '\n')
+            treatment_scores = payload.get('treatment_scores') or {}
+            score = None
+            if isinstance(treatment_scores, dict):
+                try:
+                    score = float(treatment_scores.get(slug))
+                except (TypeError, ValueError):
+                    score = None
+
+            # The configured Step6 prompt defines:
+            #   accepted = flag 1 / score 0.95
+            #   review   = flag 0 / score 0.40
+            #   rejected = flag 0 / score 0.05
+            # Keep the flag as the authoritative acceptance signal for backward
+            # compatibility. Missing or unexpected non-accept scores are routed
+            # to review so incomplete metadata is not silently rejected.
+            if is_rnaseq != 1:
+                rejected.append(proj_id)
+            elif val == 1:
+                accepted.append(proj_id)
+            elif score is not None and abs(score - 0.05) < 1e-9:
+                rejected.append(proj_id)
+            else:
+                review.append(proj_id)
+
+        def _write_ids(path: str, ids: List[str]) -> None:
+            with open(path, 'w', encoding='utf-8') as wf:
+                for pid in sorted(ids):
+                    wf.write(pid + '\n')
+
+        # Preserve the legacy category IDs file as an alias of accepted IDs.
+        _write_ids(ids_path, accepted)
+        _write_ids(accepted_ids_path, accepted)
+        _write_ids(review_ids_path, review)
+        _write_ids(rejected_ids_path, rejected)
 
         copied = 0
-        for pid in selected:
+        for pid in accepted:
             src = os.path.join(yaml_integrate_dir, f"{pid}_integrate.yaml")
             if not os.path.exists(src) and shared_yaml_dir:
                 candidate = os.path.join(shared_yaml_dir, f"{pid}_integrate.yaml")
@@ -147,7 +180,11 @@ def main():
                     copied += 1
                 except Exception:
                     pass
-        print(f"[INFO] category '{label}' ({slug}): wrote {ids_path} ({len(selected)} ids); copied yaml={copied}")
+        print(
+            f"[INFO] category '{label}' ({slug}): "
+            f"accepted={len(accepted)}, review={len(review)}, "
+            f"rejected={len(rejected)}; copied accepted yaml={copied}"
+        )
 
 
 if __name__ == '__main__':

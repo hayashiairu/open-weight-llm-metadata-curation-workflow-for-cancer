@@ -96,16 +96,17 @@ run:
 
 
 search:
-  # Category settings to generate search expressions from specified keywords
+  # Run the workflow separately for each cancer type.
+  # Replace Category1 with the canonical name and synonyms of the target cancer.
+  # Keep the canonical cancer name first because it is also used to build the
+  # Step6/Step7 output key and directory name.
+  # Do not add "normal", "matched", or "untreated" here: terms within a
+  # category are OR-combined, so eligibility conditions are evaluated by Step6.
   keywords:
-    Organism: Arabidopsis thaliana
-    Category1: ABA, abscisic acid
-    # You can specify multiple categories as below
-    # Organism: Arabidopsis thaliana, Oryza sativa
-    # Category1: ABA, abscisic acid
-    # Category2: drought, dehydration, desiccation
-    # Category3: sodium chloride, salt, salinity, nacl
+    Organism: Homo sapiens
+    Category1: gastric cancer, gastric carcinoma, gastric neoplasm, stomach cancer, stomach carcinoma, stomach neoplasm
 
-    # The organism/species can also be changed
-    # Organism: Solanum lycopersicum
-    # Category1: heat, high temperature
+    # Examples for cancer-specific runs (enable one Category1 definition only):
+    # Category1: breast cancer, breast carcinoma, mammary cancer, mammary carcinoma
+    # Category1: colorectal cancer, colorectal carcinoma, colon cancer, colon carcinoma, rectal cancer, rectal carcinoma, CRC
+    # Category1: lung adenocarcinoma, pulmonary adenocarcinoma, LUAD
