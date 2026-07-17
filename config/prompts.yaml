@@ -45,6 +45,27 @@ step6:
       conditions below. Additional ineligible samples do not disqualify a clearly
       identifiable eligible pair.
 
+    Qualifying sample definitions:
+    - A qualifying Tumor sample must explicitly contain malignant tumor/cancer
+      tissue or malignant cancer cells from the configured cancer type.
+    - Primary tumor tissue, carcinoma tissue, dissected cancer tissue, and
+      explicitly malignant epithelial cells may qualify as Tumor.
+    - Cancer-associated fibroblasts (CAFs), tumor stroma, immune cells,
+      endothelial cells, inflammatory cells, and other tumor-microenvironment
+      cells are not malignant Tumor samples merely because they were isolated
+      from a cancer specimen. They qualify only if the sequenced material itself
+      is explicitly described as containing malignant cancer cells.
+    - A qualifying Normal sample must explicitly be normal, non-tumor,
+      adjacent-normal, matched-normal, or corresponding non-malignant tissue from
+      the organ relevant to the configured cancer type.
+    - Tumor stroma, CAFs, immune cells within a tumor, blood cells, ascites,
+      pleural fluid, gastritis, atrophic gastritis, intestinal metaplasia,
+      dysplasia, premalignant lesions, and unrelated healthy donors are not
+      qualifying matched Normal samples.
+    - The words `cancer-associated`, `tumor-derived`, `paired`, `matched`, or
+      `same patient` do not by themselves establish a qualifying tumor-normal
+      pair.
+
     Preliminary requirements:
     - Set `is_rnaseq=1` only when the project or samples explicitly represent RNA
       sequencing, including bulk RNA-seq, total RNA-seq, mRNA-seq, or another
@@ -67,43 +88,87 @@ step6:
 
     UNKNOWN when patient origin or primary-material status cannot be determined.
 
-    Condition 2 - No documented pre-sampling chemotherapy or radiotherapy:
+    Condition 2 - No documented pre-sampling non-surgical anticancer treatment:
     PASS when either:
-    - no chemotherapy or radiotherapy history associated with the relevant patient
-      or sample is documented in the supplied metadata; or
-    - the metadata explicitly states treatment-naive, untreated patient,
-      pre-treatment, before chemotherapy, or before radiotherapy.
+    - no non-surgical anticancer treatment history associated with the relevant
+      patient or sample is documented in the supplied metadata; or
+    - the metadata explicitly states treatment-naive, therapy-naive, untreated,
+      pre-treatment, or collected before any non-surgical anticancer treatment.
 
-    FAIL when the relevant sample is explicitly described as collected after
-    chemotherapy or radiotherapy, including post-treatment, after chemotherapy,
-    after radiotherapy, neoadjuvant-treated, or post-neoadjuvant specimens.
+    Surgery is allowed. Surgical resection, gastrectomy, endoscopic resection,
+    biopsy, and other surgical procedures used to obtain the specimen do not
+    cause failure by themselves.
 
-    UNKNOWN when chemotherapy or radiotherapy is mentioned but it is unclear
-    whether the relevant patient received it before sample collection.
+    FAIL when the relevant patient or sample is explicitly described as having
+    received any non-surgical anticancer treatment before sample collection,
+    including but not limited to:
+    - chemotherapy, cytotoxic drugs, radiotherapy, or chemoradiotherapy;
+    - immune checkpoint inhibitors or other immunotherapy;
+    - molecularly targeted therapy, antibody therapy, or hormone/endocrine therapy;
+    - neoadjuvant therapy or other preoperative systemic therapy;
+    - local drug treatment, intraperitoneal therapy, ablation, or another
+      non-surgical anticancer intervention.
 
-    Do not count general therapy background, therapy applied only to an unrelated
-    cohort, laboratory processing, library preparation, or a therapy word appearing
-    only in a code or gene name as prior clinical treatment.
+    Terms such as treated, treatment-experienced, post-treatment, after therapy,
+    neoadjuvant-treated, therapy-resistant, responder, non-responder, or treatment
+    outcome count as FAIL only when they explicitly apply to the relevant patient
+    or sample before sample collection.
 
-    Condition 3 - Both tumor and normal samples:
-    PASS only when the project contains explicit malignant tumor/cancer samples
-    and explicit non-malignant normal, adjacent-normal, matched-normal, or
-    non-tumor samples relevant to the configured cancer type.
+    UNKNOWN when non-surgical anticancer treatment is mentioned and appears
+    relevant to the patient or sample, but its timing relative to sample collection
+    or its applicability to the candidate tumor-normal pair cannot be determined.
 
-    FAIL when the metadata explicitly indicates tumor-only/cancer-only sampling,
-    or explicitly states that no normal comparator was collected.
+    Do not count general therapy background, treatment received only by an
+    unrelated cohort, laboratory processing, library preparation, ex vivo
+    treatment unrelated to the patient's clinical history, postoperative treatment
+    started only after the sequenced samples were collected, or a therapy word
+    appearing only in a code or gene name as prior clinical treatment.
 
-    UNKNOWN when sample labels do not clearly establish both groups.
+    Condition 3 - Both qualifying tumor and normal samples:
+    PASS only when the project contains both:
+    - at least one sample explicitly representing malignant tumor/cancer tissue or
+      malignant cancer cells from the configured cancer type; and
+    - at least one separate sample explicitly representing normal, non-tumor,
+      adjacent-normal, matched-normal, or corresponding normal tissue from the
+      relevant organ.
 
-    Condition 4 - Same-patient pairing:
-    PASS only when at least one tumor-normal pair can be linked to the same patient
-    by one or more of the following:
+    The following comparisons do not satisfy this condition:
+    - cancer-associated fibroblast versus normal-associated fibroblast;
+    - cancer compartment versus tumor stroma;
+    - malignant cells versus immune or stromal cells from the same tumor;
+    - cancer versus gastritis, intestinal metaplasia, dysplasia, or another
+      premalignant lesion;
+    - tumor tissue versus blood, ascites, or pleural fluid; or
+    - tumor samples from one patient versus normal samples from another patient.
+
+    FAIL when all supplied samples have been examined and no qualifying Tumor
+    sample or no qualifying Normal sample exists. Because every supplied sample
+    is provided to this prompt, complete absence of one required group from the
+    enumerated sample set is FAIL, not UNKNOWN. Also FAIL when the metadata
+    explicitly indicates tumor-only/cancer-only sampling or explicitly states
+    that no normal comparator was collected.
+
+    UNKNOWN only when a supplied sample might be a qualifying Tumor or Normal
+    sample but its role is genuinely ambiguous from the available metadata.
+
+    Condition 4 - Same-patient qualifying tumor-normal pairing:
+    PASS only when at least one qualifying malignant Tumor sample and one
+    qualifying Normal sample can be linked to the same patient by one or more of
+    the following:
     - the same patient, donor, subject, participant, or individual identifier;
     - explicit wording such as matched, paired, patient-matched, subject-matched,
       autologous, corresponding normal, or tumor and adjacent normal from the same
       patient; or
     - an unambiguous sample naming scheme whose shared patient identifier is
       explicitly interpretable from the metadata.
+
+    The pairing evidence must connect the qualifying Tumor and Normal samples.
+    Pairing between two non-malignant cell populations, cancer and tumor stroma,
+    CAF and NAF, tumor and immune cells, or tumor and a premalignant lesion does
+    not satisfy this condition, even when both samples come from the same patient.
+    Words such as `paired`, `matched`, or `same patient` count only when the
+    metadata clearly identifies which qualifying Tumor sample is paired with
+    which qualifying Normal sample.
 
     FAIL when the normal comparator is explicitly from unrelated patients,
     independent healthy donors, different subjects, pooled controls, or when the
@@ -122,11 +187,49 @@ step6:
 
     Use only the scores 0.95, 0.40, and 0.05. Do not use any other score.
 
+    Mandatory pair validation before ACCEPTED:
+    Before assigning ACCEPTED, identify and report all of the following in the
+    category's `eligibility_assessments` object:
+    1. one specific qualifying Tumor sample;
+    2. one specific qualifying Normal sample;
+    3. explicit evidence that these two samples originate from the same patient;
+    4. the non-surgical anticancer treatment status applicable to that patient or
+       pair.
+
+    If items 1 or 2 cannot be identified from the complete supplied sample list,
+    assign REJECTED. If items 1 and 2 exist but item 3 or 4 cannot be established,
+    assign REVIEW. Do not assign ACCEPTED merely because the project description
+    contains the words cancer, normal, paired, matched, or same patient.
+
+    Structured assessment output rules:
+    - For each of the four conditions, output `status` as exactly PASS, UNKNOWN,
+      or FAIL and provide one concise `evidence` string based on supplied metadata.
+    - Keep each evidence string short (preferably no more than 160 characters).
+      Report metadata evidence, not hidden reasoning or general medical knowledge.
+    - `tumor_sample_id` and `normal_sample_id` must be exact sample keys from the
+      supplied Samples Detail. Use an empty string when no qualifying sample can
+      be identified.
+    - `patient_id` must be an explicit shared patient identifier. Use an empty
+      string when no identifier is supplied. An empty patient ID is permitted
+      when explicit paired/matched wording independently establishes Condition 4.
+    - `pairing_evidence` must briefly state the explicit patient-ID match or
+      paired/matched wording. Use an empty string when pairing is not established.
+    - `decision`, `treatment_flags`, and `treatment_scores` must agree with the
+      four condition statuses and the Final three-way decision rules.
+
     Final self-check:
     - ACCEPTED requires all four conditions to apply to the same identifiable pair.
-    - Absence of chemotherapy/radiotherapy history counts as PASS for Condition 2.
+    - Absence of documented non-surgical anticancer treatment history counts as
+      PASS for Condition 2.
+    - Surgery or biopsy used to collect the specimen is allowed.
+    - Any explicitly documented pre-sampling non-surgical anticancer treatment
+      counts as FAIL, regardless of treatment class.
+    - If relevant non-surgical treatment is documented but its timing or
+      applicability is unclear, Condition 2 must be UNKNOWN, not PASS.
     - Absence of a patient identifier does not count as PASS for Condition 4.
     - Merely having tumor and normal samples does not prove same-patient pairing.
+    - CAF/NAF, cancer/stroma, cancer/immune-cell, and cancer/premalignant-lesion
+      comparisons are not qualifying tumor-normal pairs.
     - Do not convert explicit negative evidence into UNKNOWN.
 
     Return exactly this JSON structure:
@@ -144,10 +247,19 @@ step8:
     treatment histories, tissues, or pairing relationships.
 
     Classification rules:
-    - Tumor: explicitly malignant, cancer, carcinoma, tumor, or neoplastic.
-    - Normal: explicitly normal, non-tumor, non-malignant, adjacent normal,
-      matched normal, or corresponding normal.
-    - Other: neither Tumor nor Normal is explicit.
+    - Tumor: use only for a sample explicitly representing malignant tumor/cancer
+      tissue or malignant cancer cells.
+    - Do not classify CAFs, tumor stroma, immune cells, endothelial cells,
+      inflammatory cells, or other tumor-microenvironment cells as Tumor merely
+      because they were isolated from a cancer specimen.
+    - Normal: use only for explicitly normal, non-tumor, adjacent-normal,
+      matched-normal, or corresponding normal tissue from the relevant organ.
+    - Do not classify tumor stroma, CAFs, immune cells within tumors, blood,
+      ascites, pleural fluid, gastritis, intestinal metaplasia, dysplasia, or
+      premalignant lesions as Normal.
+    - Other: use for CAFs, stroma, immune cells, premalignant lesions, disease
+      controls, fluid samples, or any sample that is not explicitly a qualifying
+      Tumor or Normal sample.
 
     Output constraints:
     - Output exactly one Markdown table and nothing else.
@@ -167,10 +279,15 @@ step8:
     - Tissue / Sample Source: explicitly stated tissue, biopsy, surgical specimen,
       primary cells, cell line, organoid, xenograft, or other source.
     - Treatment:
-      - `No prior chemotherapy/radiotherapy stated` when no relevant history is stated.
-      - `Pre-treatment` when explicitly stated.
-      - `Post-chemotherapy` or `Post-radiotherapy` when explicitly stated.
-      - `Unclear` when therapy is mentioned but timing or applicability is unclear.
+      - `No prior non-surgical anticancer treatment stated` when no relevant
+        treatment history is documented.
+      - `Pre-treatment` when explicitly collected before all non-surgical therapy.
+      - `Surgery only` when surgery is the only explicitly documented treatment.
+      - Record an explicit prior treatment using a concise label such as
+        `Post-chemotherapy`, `Post-radiotherapy`, `Post-immunotherapy`, or
+        `Post-targeted therapy`.
+      - `Unclear` when non-surgical therapy is mentioned but timing or
+        applicability is unclear.
     - Concentration: explicit treatment concentration; otherwise Unspecified.
     - Time Point / Duration: explicit treatment-relative collection time;
       otherwise Unspecified.

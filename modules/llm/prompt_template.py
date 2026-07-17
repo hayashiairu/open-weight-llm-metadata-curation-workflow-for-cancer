@@ -184,9 +184,29 @@ def create_prompt_from_yaml(
             json_outline_lines.append(f'    "{slug}": 0.00-1.00,')
         if json_outline_lines[-1].endswith(','):
             json_outline_lines[-1] = json_outline_lines[-1].rstrip(',')
+        json_outline_lines.append('  },')
+    else:
+        json_outline_lines.append('  "treatment_scores": {},')
+    if categories:
+        json_outline_lines.append('  "eligibility_assessments": {')
+        for cat_idx, cat in enumerate(categories):
+            slug = cat.get('slug') or ''
+            json_outline_lines.extend([
+                f'    "{slug}": {{',
+                '      "condition1_primary_material": {"status": "PASS|UNKNOWN|FAIL", "evidence": "..."},',
+                '      "condition2_no_nonsurgical_treatment": {"status": "PASS|UNKNOWN|FAIL", "evidence": "..."},',
+                '      "condition3_tumor_and_normal": {"status": "PASS|UNKNOWN|FAIL", "evidence": "..."},',
+                '      "condition4_same_patient_pair": {"status": "PASS|UNKNOWN|FAIL", "evidence": "..."},',
+                '      "tumor_sample_id": "sample key or empty string",',
+                '      "normal_sample_id": "sample key or empty string",',
+                '      "patient_id": "explicit patient ID or empty string",',
+                '      "pairing_evidence": "short explicit evidence or empty string",',
+                '      "decision": "ACCEPTED|REVIEW|REJECTED"',
+                '    }' + (',' if cat_idx < len(categories) - 1 else ''),
+            ])
         json_outline_lines.append('  }')
     else:
-        json_outline_lines.append('  "treatment_scores": {}')
+        json_outline_lines.append('  "eligibility_assessments": {}')
     json_outline_lines.append('}')
     json_outline = "\n".join(json_outline_lines)
 

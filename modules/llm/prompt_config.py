@@ -154,7 +154,10 @@ Analyze the provided project data (YAML-derived summary) and produce a concise, 
 def _load_prompts_file() -> Dict[str, Dict[str, str]]:
     path = os.environ.get(ENV_PATH_VAR) or DEFAULT_CONFIG_PATH
     if not os.path.exists(path):
-        return {}
+        raise FileNotFoundError(
+            f"Prompt configuration not found: {path}. "
+            "Refusing to fall back to the legacy experiment-classification prompt."
+        )
     with open(path, "r", encoding="utf-8") as fh:
         data = yaml.safe_load(fh) or {}
     result: Dict[str, Dict[str, str]] = {}
@@ -173,7 +176,14 @@ def _load_prompts_file() -> Dict[str, Dict[str, str]]:
 
 def get_prompts(step: str) -> Dict[str, str]:
     config = _load_prompts_file()
-    merged = DEFAULT_PROMPTS.get(step, {}).copy()
     overrides = config.get(step, {})
-    merged.update({k: v for k, v in overrides.items() if isinstance(v, str) and v.strip()})
-    return merged
+    required = ("system", "template")
+    missing = [
+        key for key in required
+        if not isinstance(overrides.get(key), str) or not overrides.get(key, "").strip()
+    ]
+    if missing:
+        raise ValueError(
+            f"Prompt configuration for {step!r} is missing: {', '.join(missing)}"
+        )
+    return {key: overrides[key] for key in required}

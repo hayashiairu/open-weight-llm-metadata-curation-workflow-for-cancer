@@ -307,6 +307,54 @@ class LLMClient:
             }
             required.extend(["treatment_flags", "treatment_scores"])
 
+        condition_schema = {
+            "type": "object",
+            "properties": {
+                "status": {"type": "string", "enum": ["PASS", "UNKNOWN", "FAIL"]},
+                "evidence": {"type": "string"},
+            },
+            "required": ["status", "evidence"],
+            "additionalProperties": False,
+        }
+        assessment_properties: Dict[str, Any] = {}
+        for slug, _ in treatments:
+            assessment_properties[slug] = {
+                "type": "object",
+                "properties": {
+                    "condition1_primary_material": condition_schema,
+                    "condition2_no_nonsurgical_treatment": condition_schema,
+                    "condition3_tumor_and_normal": condition_schema,
+                    "condition4_same_patient_pair": condition_schema,
+                    "tumor_sample_id": {"type": "string"},
+                    "normal_sample_id": {"type": "string"},
+                    "patient_id": {"type": "string"},
+                    "pairing_evidence": {"type": "string"},
+                    "decision": {
+                        "type": "string",
+                        "enum": ["ACCEPTED", "REVIEW", "REJECTED"],
+                    },
+                },
+                "required": [
+                    "condition1_primary_material",
+                    "condition2_no_nonsurgical_treatment",
+                    "condition3_tumor_and_normal",
+                    "condition4_same_patient_pair",
+                    "tumor_sample_id",
+                    "normal_sample_id",
+                    "patient_id",
+                    "pairing_evidence",
+                    "decision",
+                ],
+                "additionalProperties": False,
+            }
+        properties["eligibility_assessments"] = {
+            "type": "object",
+            "properties": assessment_properties,
+            "required": [slug for slug, _ in treatments],
+            "additionalProperties": False,
+        }
+        required.append("eligibility_assessments")
+
         return {
             "name": "bioproject_dynamic_classification",
             "schema": {

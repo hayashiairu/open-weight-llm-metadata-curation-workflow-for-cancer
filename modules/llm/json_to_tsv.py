@@ -5,8 +5,10 @@ from typing import List, Dict, Any, Optional
 
 try:
     from modules.classification_config import build_species_keys, build_treatment_keys
+    from modules.llm.vote import ELIGIBILITY_CONDITION_KEYS, derive_eligibility_decision
 except ImportError:  # pragma: no cover
     from modules.classification_config import build_species_keys, build_treatment_keys  # type: ignore
+    from modules.llm.vote import ELIGIBILITY_CONDITION_KEYS, derive_eligibility_decision  # type: ignore
 
 
 def convert(json_dir: str, output_file: str, classification: Optional[Dict[str, Any]] = None) -> None:
@@ -76,6 +78,40 @@ def convert(json_dir: str, output_file: str, classification: Optional[Dict[str, 
                     elif score_val > 1.0:
                         score_val = 1.0
                 base[f'treatment_prob.{slug}'] = score_val
+
+            assessments = r.get('eligibility_assessments') or {}
+            if not isinstance(assessments, dict):
+                assessments = {}
+            for slug, _ in treatment_pairs:
+                assessment = assessments.get(slug)
+                if not isinstance(assessment, dict):
+                    assessment = {}
+                for index, condition_key in enumerate(ELIGIBILITY_CONDITION_KEYS, start=1):
+                    condition = assessment.get(condition_key)
+                    if not isinstance(condition, dict):
+                        condition = {}
+                    base[f'eligibility.{slug}.condition{index}_status'] = str(
+                        condition.get('status') or ''
+                    )
+                    base[f'eligibility.{slug}.condition{index}_evidence'] = str(
+                        condition.get('evidence') or ''
+                    )
+                base[f'eligibility.{slug}.tumor_sample_id'] = str(
+                    assessment.get('tumor_sample_id') or ''
+                )
+                base[f'eligibility.{slug}.normal_sample_id'] = str(
+                    assessment.get('normal_sample_id') or ''
+                )
+                base[f'eligibility.{slug}.patient_id'] = str(
+                    assessment.get('patient_id') or ''
+                )
+                base[f'eligibility.{slug}.pairing_evidence'] = str(
+                    assessment.get('pairing_evidence') or ''
+                )
+                base[f'eligibility.{slug}.decision'] = (
+                    derive_eligibility_decision(assessment)
+                    or str(assessment.get('decision') or '')
+                )
         else:
             # Legacy columns
             base.update({

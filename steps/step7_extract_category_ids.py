@@ -2,6 +2,7 @@
 import os
 import sys
 import json
+import csv
 import shutil
 import yaml
 from typing import Dict, List, Any, Optional
@@ -14,6 +15,7 @@ from modules.env_utils import load_dotenv_if_present
 load_dotenv_if_present(ROOT)
 
 from modules.classification_config import load_classification, build_treatment_keys  # type: ignore
+from modules.llm.vote import derive_eligibility_decision  # type: ignore
 
 
 def _load_model_info(out_base: str) -> Dict[str, Any]:
@@ -98,6 +100,7 @@ def main():
     payloads = _load_json_payloads(json_dir)
     treatment_pairs = build_treatment_keys(classification)
     legacy_map = {slug: legacy_key for slug, legacy_key in treatment_pairs}
+    validation_rows: List[Dict[str, Any]] = []
 
     for cat in categories:
         slug = cat.get('slug') or 'category'
@@ -139,21 +142,62 @@ def main():
                 except (TypeError, ValueError):
                     score = None
 
-            # The configured Step6 prompt defines:
-            #   accepted = flag 1 / score 0.95
-            #   review   = flag 0 / score 0.40
-            #   rejected = flag 0 / score 0.05
-            # Keep the flag as the authoritative acceptance signal for backward
-            # compatibility. Missing or unexpected non-accept scores are routed
-            # to review so incomplete metadata is not silently rejected.
+            assessments = payload.get('eligibility_assessments') or {}
+            assessment = assessments.get(slug) if isinstance(assessments, dict) else None
+            structured_decision = derive_eligibility_decision(assessment)
+            issues: List[str] = []
+
             if is_rnaseq != 1:
-                rejected.append(proj_id)
-            elif val == 1:
+                final_decision = 'REJECTED'
+                if structured_decision and structured_decision != final_decision:
+                    issues.append('non_rnaseq_override')
+            elif structured_decision:
+                final_decision = structured_decision
+                expected_flag = 1 if final_decision == 'ACCEPTED' else 0
+                expected_score = {
+                    'ACCEPTED': 0.95,
+                    'REVIEW': 0.40,
+                    'REJECTED': 0.05,
+                }[final_decision]
+                if val != expected_flag:
+                    issues.append(f'flag_mismatch:{val}->{expected_flag}')
+                if score is None or abs(score - expected_score) >= 1e-9:
+                    issues.append(f'score_mismatch:{score}->{expected_score}')
+                reported_decision = str(assessment.get('decision') or '').strip().upper()
+                if reported_decision and reported_decision != final_decision:
+                    issues.append(
+                        f'decision_mismatch:{reported_decision}->{final_decision}'
+                    )
+            else:
+                # Backward compatibility for Step6 JSON created before structured
+                # eligibility assessments were introduced.
+                if val == 1:
+                    final_decision = 'ACCEPTED'
+                elif score is not None and abs(score - 0.05) < 1e-9:
+                    final_decision = 'REJECTED'
+                else:
+                    final_decision = 'REVIEW'
+
+            if final_decision == 'ACCEPTED':
                 accepted.append(proj_id)
-            elif score is not None and abs(score - 0.05) < 1e-9:
+            elif final_decision == 'REJECTED':
                 rejected.append(proj_id)
             else:
                 review.append(proj_id)
+
+            validation_rows.append({
+                'Accession': proj_id,
+                'Category': slug,
+                'ValidationSource': 'structured' if structured_decision else 'legacy',
+                'ReportedFlag': val,
+                'ReportedScore': '' if score is None else score,
+                'ReportedDecision': (
+                    str(assessment.get('decision') or '')
+                    if isinstance(assessment, dict) else ''
+                ),
+                'ValidatedDecision': final_decision,
+                'Issues': ';'.join(issues),
+            })
 
         def _write_ids(path: str, ids: List[str]) -> None:
             with open(path, 'w', encoding='utf-8') as wf:
@@ -185,6 +229,19 @@ def main():
             f"accepted={len(accepted)}, review={len(review)}, "
             f"rejected={len(rejected)}; copied accepted yaml={copied}"
         )
+
+    logs_dir = os.path.join(out_base, 'logs')
+    os.makedirs(logs_dir, exist_ok=True)
+    validation_path = os.path.join(logs_dir, 'step7_eligibility_validation.tsv')
+    with open(validation_path, 'w', encoding='utf-8', newline='') as f:
+        columns = [
+            'Accession', 'Category', 'ValidationSource', 'ReportedFlag',
+            'ReportedScore', 'ReportedDecision', 'ValidatedDecision', 'Issues',
+        ]
+        writer = csv.DictWriter(f, delimiter='\t', fieldnames=columns)
+        writer.writeheader()
+        writer.writerows(sorted(validation_rows, key=lambda row: (row['Category'], row['Accession'])))
+    print(f"wrote: {validation_path} rows: {len(validation_rows)}")
 
 
 if __name__ == '__main__':
