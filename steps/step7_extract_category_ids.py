@@ -18,6 +18,79 @@ from modules.classification_config import load_classification, build_treatment_k
 from modules.llm.vote import derive_eligibility_decision  # type: ignore
 
 
+def _resolve_integrated_yaml_path(
+    proj_id: str,
+    yaml_integrate_dir: str,
+    shared_yaml_dir: Optional[str],
+) -> Optional[str]:
+    filename = f"{proj_id}_integrate.yaml"
+    candidates = [os.path.join(yaml_integrate_dir, filename)]
+    if shared_yaml_dir:
+        candidates.append(os.path.join(shared_yaml_dir, filename))
+    for path in candidates:
+        if os.path.isfile(path):
+            return path
+    return None
+
+
+def _strategy_kind(value: Any) -> str:
+    """Classify an explicit sample strategy as RNA, non-RNA, or unknown."""
+    text = str(value or '').strip()
+    if not text:
+        return 'unknown'
+    normalized = ''.join(ch for ch in text.lower() if ch.isalnum())
+    if 'rnaseq' in normalized or 'transcriptomesequencing' in normalized:
+        return 'rna'
+    return 'non_rna'
+
+
+def _load_sample_strategies(path: str) -> Dict[str, str]:
+    with open(path, 'r', encoding='utf-8') as f:
+        data = yaml.safe_load(f) or {}
+    samples = data.get('samples') if isinstance(data, dict) else None
+    if not isinstance(samples, list):
+        return {}
+    result: Dict[str, str] = {}
+    for sample in samples:
+        if not isinstance(sample, dict):
+            continue
+        key = str(sample.get('key') or '').strip()
+        if key:
+            result[key] = str(sample.get('strategy') or '').strip()
+    return result
+
+
+def _validate_selected_pair_assays(
+    assessment: Dict[str, Any],
+    strategies: Dict[str, str],
+) -> tuple[Optional[str], str, str, List[str]]:
+    """Return an override decision when an accepted pair is not two RNA assays."""
+    tumor_id = str(assessment.get('tumor_sample_id') or '').strip()
+    normal_id = str(assessment.get('normal_sample_id') or '').strip()
+    tumor_strategy = strategies.get(tumor_id, '')
+    normal_strategy = strategies.get(normal_id, '')
+    issues: List[str] = []
+
+    statuses = (
+        ('tumor', tumor_id, tumor_strategy, _strategy_kind(tumor_strategy)),
+        ('normal', normal_id, normal_strategy, _strategy_kind(normal_strategy)),
+    )
+    if any(kind == 'non_rna' for _, _, _, kind in statuses):
+        for role, _, strategy, kind in statuses:
+            if kind == 'non_rna':
+                issues.append(f'{role}_non_rnaseq:{strategy}')
+        return 'REJECTED', tumor_strategy, normal_strategy, issues
+
+    if any(kind == 'unknown' for _, _, _, kind in statuses):
+        for role, sample_id, _, kind in statuses:
+            if kind == 'unknown':
+                reason = 'sample_not_found' if sample_id and sample_id not in strategies else 'strategy_missing'
+                issues.append(f'{role}_{reason}')
+        return 'REVIEW', tumor_strategy, normal_strategy, issues
+
+    return None, tumor_strategy, normal_strategy, issues
+
+
 def _load_model_info(out_base: str) -> Dict[str, Any]:
     info_path = os.path.join(out_base, 'logs', 'model_info.json')
     if not os.path.exists(info_path):
@@ -98,6 +171,7 @@ def main():
     shared_yaml_dir = os.path.join(shared_base, 'yaml_integrate') if shared_base else None
 
     payloads = _load_json_payloads(json_dir)
+    strategy_cache: Dict[str, Optional[Dict[str, str]]] = {}
     treatment_pairs = build_treatment_keys(classification)
     legacy_map = {slug: legacy_key for slug, legacy_key in treatment_pairs}
     validation_rows: List[Dict[str, Any]] = []
@@ -178,6 +252,32 @@ def main():
                 else:
                     final_decision = 'REVIEW'
 
+            tumor_strategy = ''
+            normal_strategy = ''
+            if final_decision == 'ACCEPTED' and isinstance(assessment, dict):
+                if proj_id not in strategy_cache:
+                    yaml_path = _resolve_integrated_yaml_path(
+                        proj_id, yaml_integrate_dir, shared_yaml_dir
+                    )
+                    if yaml_path is None:
+                        strategy_cache[proj_id] = None
+                    else:
+                        try:
+                            strategy_cache[proj_id] = _load_sample_strategies(yaml_path)
+                        except Exception:
+                            strategy_cache[proj_id] = None
+                strategies = strategy_cache.get(proj_id)
+                if strategies is None:
+                    final_decision = 'REVIEW'
+                    issues.append('pair_assay_yaml_unavailable')
+                else:
+                    assay_decision, tumor_strategy, normal_strategy, assay_issues = (
+                        _validate_selected_pair_assays(assessment, strategies)
+                    )
+                    issues.extend(assay_issues)
+                    if assay_decision:
+                        final_decision = assay_decision
+
             if final_decision == 'ACCEPTED':
                 accepted.append(proj_id)
             elif final_decision == 'REJECTED':
@@ -195,6 +295,8 @@ def main():
                     str(assessment.get('decision') or '')
                     if isinstance(assessment, dict) else ''
                 ),
+                'TumorStrategy': tumor_strategy,
+                'NormalStrategy': normal_strategy,
                 'ValidatedDecision': final_decision,
                 'Issues': ';'.join(issues),
             })
@@ -236,7 +338,8 @@ def main():
     with open(validation_path, 'w', encoding='utf-8', newline='') as f:
         columns = [
             'Accession', 'Category', 'ValidationSource', 'ReportedFlag',
-            'ReportedScore', 'ReportedDecision', 'ValidatedDecision', 'Issues',
+            'ReportedScore', 'ReportedDecision', 'TumorStrategy',
+            'NormalStrategy', 'ValidatedDecision', 'Issues',
         ]
         writer = csv.DictWriter(f, delimiter='\t', fieldnames=columns)
         writer.writeheader()

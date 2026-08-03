@@ -46,6 +46,12 @@ step6:
       identifiable eligible pair.
 
     Qualifying sample definitions:
+    - Every candidate Tumor and Normal sample must itself be an RNA-seq sample.
+      Project-level presence of RNA-seq is not sufficient; verify the sequencing
+      strategy of each selected sample separately.
+    - Never form a qualifying pair by combining an RNA-seq sample with a WGS,
+      WES, DNA-seq, ATAC-seq, ChIP-seq, methylation-seq, or other non-RNA-seq
+      sample, even when the samples share a patient identifier.
     - A qualifying Tumor sample must explicitly contain malignant tumor/cancer
       tissue or malignant cancer cells from the configured cancer type.
     - Primary tumor tissue, carcinoma tissue, dissected cancer tissue, and
@@ -126,11 +132,18 @@ step6:
 
     Condition 3 - Both qualifying tumor and normal samples:
     PASS only when the project contains both:
-    - at least one sample explicitly representing malignant tumor/cancer tissue or
-      malignant cancer cells from the configured cancer type; and
-    - at least one separate sample explicitly representing normal, non-tumor,
-      adjacent-normal, matched-normal, or corresponding normal tissue from the
-      relevant organ.
+    - at least one RNA-seq sample explicitly representing malignant tumor/cancer
+      tissue or malignant cancer cells from the configured cancer type; and
+    - at least one separate RNA-seq sample explicitly representing normal,
+      non-tumor, adjacent-normal, matched-normal, or corresponding normal tissue
+      from the relevant organ.
+
+    The Tumor and Normal samples must both have an explicitly qualifying RNA-seq
+    assay. A Tumor RNA-seq sample paired only with Normal WGS/WES/DNA data, or a
+    Normal RNA-seq sample paired only with Tumor WGS/WES/DNA data, is not a
+    qualifying RNA-seq pair. If RNA-seq samples exist for only one side and all
+    samples on the other side explicitly use non-RNA assays, this condition is
+    FAIL, not UNKNOWN.
 
     The following comparisons do not satisfy this condition:
     - cancer-associated fibroblast versus normal-associated fibroblast;
@@ -190,8 +203,8 @@ step6:
     Mandatory pair validation before ACCEPTED:
     Before assigning ACCEPTED, identify and report all of the following in the
     category's `eligibility_assessments` object:
-    1. one specific qualifying Tumor sample;
-    2. one specific qualifying Normal sample;
+    1. one specific qualifying Tumor RNA-seq sample;
+    2. one specific qualifying Normal RNA-seq sample;
     3. explicit evidence that these two samples originate from the same patient;
     4. the non-surgical anticancer treatment status applicable to that patient or
        pair.
@@ -209,6 +222,10 @@ step6:
     - `tumor_sample_id` and `normal_sample_id` must be exact sample keys from the
       supplied Samples Detail. Use an empty string when no qualifying sample can
       be identified.
+    - Before reporting either sample ID, verify that its own `strategy` field or
+      other explicit sample-level metadata identifies an RNA-seq assay. Do not
+      use a WGS, WES, DNA-seq, or other non-RNA sample as either member of the
+      reported pair.
     - `patient_id` must be an explicit shared patient identifier. Use an empty
       string when no identifier is supplied. An empty patient ID is permitted
       when explicit paired/matched wording independently establishes Condition 4.
@@ -219,6 +236,8 @@ step6:
 
     Final self-check:
     - ACCEPTED requires all four conditions to apply to the same identifiable pair.
+    - Both members of that pair must independently be verified as RNA-seq; a
+      shared patient ID does not compensate for an assay mismatch.
     - Absence of documented non-surgical anticancer treatment history counts as
       PASS for Condition 2.
     - Surgery or biopsy used to collect the specimen is allowed.
