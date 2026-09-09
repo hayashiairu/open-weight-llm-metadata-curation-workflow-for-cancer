@@ -36,6 +36,11 @@ step6:
 
     Evidence policy:
     - Use only information explicitly present in the supplied metadata.
+    - Research focus is not an exclusion criterion. Do not exclude a project or
+      sample merely because its title, description, publication, hypothesis, or
+      discussed genes mention miRNA, circRNA, lncRNA, or another non-coding RNA.
+      Determine suitability from the actual assay and library preparation of each
+      candidate sample.
     - Do not infer facts from typical clinical practice.
     - Keywords in gene names, construct names, sample codes, citations, or general
       background text are not sufficient evidence by themselves.
@@ -46,9 +51,32 @@ step6:
       identifiable eligible pair.
 
     Qualifying sample definitions:
-    - Every candidate Tumor and Normal sample must itself be an RNA-seq sample.
-      Project-level presence of RNA-seq is not sufficient; verify the sequencing
-      strategy of each selected sample separately.
+    - This workflow is selecting data suitable for broad gene-expression analysis
+      of protein-coding genes together with lncRNAs. Every candidate Tumor and
+      Normal sample must itself use a conventional RNA-seq library suitable for
+      that purpose. Project-level presence of RNA-seq is not sufficient; verify
+      the sequencing strategy and library preparation of each selected sample
+      separately.
+    - Accept conventional total RNA-seq with rRNA depletion. Accept conventional
+      Poly(A)-selected RNA-seq, while recognizing that it measures mainly
+      polyadenylated transcripts and only the polyadenylated subset of lncRNAs.
+    - Exclude a candidate sample from a qualifying broad-expression pair when it
+      is explicitly a miRNA-seq or small-RNA-seq library, uses small-RNA enrichment
+      or short-fragment size selection, or was treated with RNase R to enrich
+      circular RNA. Such assays may still set `is_rnaseq=1`, but they are not
+      suitable members of the Tumor-Normal pair selected by this task.
+    - Do not exclude conventional RNA-seq merely because the research focuses on
+      a miRNA, circRNA, lncRNA, or other non-coding RNA. Assay and library evidence
+      takes precedence over the biological topic.
+    - If a project contains mixed assay types, retain eligible conventional
+      RNA-seq samples and exclude only the ineligible assay samples. Additional
+      miRNA-seq, small-RNA-seq, RNase-R-treated, DNA-seq, or other assay samples do
+      not disqualify an otherwise complete eligible pair.
+    - When a candidate sample is clearly RNA sequencing but its library preparation
+      cannot be determined well enough to distinguish conventional broad-expression
+      RNA-seq from small-RNA or RNase-R-enriched sequencing, treat assay suitability
+      as UNKNOWN and use REVIEW rather than REJECTED unless another complete pair
+      is explicitly suitable.
     - Never form a qualifying pair by combining an RNA-seq sample with a WGS,
       WES, DNA-seq, ATAC-seq, ChIP-seq, methylation-seq, or other non-RNA-seq
       sample, even when the samples share a patient identifier.
@@ -132,11 +160,12 @@ step6:
 
     Condition 3 - Both qualifying tumor and normal samples:
     PASS only when the project contains both:
-    - at least one RNA-seq sample explicitly representing malignant tumor/cancer
-      tissue or malignant cancer cells from the configured cancer type; and
-    - at least one separate RNA-seq sample explicitly representing normal,
-      non-tumor, adjacent-normal, matched-normal, or corresponding normal tissue
-      from the relevant organ.
+    - at least one conventional broad-expression RNA-seq sample explicitly
+      representing malignant tumor/cancer tissue or malignant cancer cells from
+      the configured cancer type; and
+    - at least one separate conventional broad-expression RNA-seq sample explicitly
+      representing normal, non-tumor, adjacent-normal, matched-normal, or
+      corresponding normal tissue from the relevant organ.
 
     The Tumor and Normal samples must both have an explicitly qualifying RNA-seq
     assay. A Tumor RNA-seq sample paired only with Normal WGS/WES/DNA data, or a
@@ -209,10 +238,12 @@ step6:
     4. the non-surgical anticancer treatment status applicable to that patient or
        pair.
 
-    If items 1 or 2 cannot be identified from the complete supplied sample list,
-    assign REJECTED. If items 1 and 2 exist but item 3 or 4 cannot be established,
-    assign REVIEW. Do not assign ACCEPTED merely because the project description
-    contains the words cancer, normal, paired, matched, or same patient.
+    If no candidate Tumor or no candidate Normal sample can be identified from the
+    complete supplied sample list, assign REJECTED. If candidate Tumor and Normal
+    RNA-seq samples exist but broad-expression library suitability, item 3, or
+    item 4 cannot be established, assign REVIEW. Do not assign ACCEPTED merely
+    because the project description contains the words cancer, normal, paired,
+    matched, or same patient.
 
     Structured assessment output rules:
     - For each of the four conditions, output `status` as exactly PASS, UNKNOWN,
@@ -238,6 +269,11 @@ step6:
     - ACCEPTED requires all four conditions to apply to the same identifiable pair.
     - Both members of that pair must independently be verified as RNA-seq; a
       shared patient ID does not compensate for an assay mismatch.
+    - Both members must be suitable for broad protein-coding-gene and lncRNA
+      expression analysis. Explicit miRNA/small-RNA enrichment or RNase R
+      treatment disqualifies that sample from the selected pair.
+    - Mentions of miRNA, circRNA, or lncRNA in the research topic do not
+      disqualify an otherwise conventional eligible RNA-seq library.
     - Absence of documented non-surgical anticancer treatment history counts as
       PASS for Condition 2.
     - Surgery or biopsy used to collect the specimen is allowed.

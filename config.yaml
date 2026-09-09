@@ -104,7 +104,7 @@ search:
   # category are OR-combined, so eligibility conditions are evaluated by Step6.
   keywords:
     Organism: Homo sapiens
-    Category1: gastric cancer, gastric carcinoma, gastric neoplasm, stomach cancer, stomach carcinoma, stomach neoplasm
+    Category1: lung cancer, lung carcinoma, lung neoplasm, pulmonary cancer, pulmonary carcinoma, pulmonary neoplasm
 
     # Examples for cancer-specific runs (enable one Category1 definition only):
     # Category1: breast cancer, breast carcinoma, mammary cancer, mammary carcinoma
